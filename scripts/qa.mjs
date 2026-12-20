@@ -709,11 +709,9 @@ report.checks.fileUrl = await filePage.evaluate(() => {
     title: document.title,
     cards: document.querySelectorAll('.art-card').length,
     creditItems: document.querySelectorAll('.credits__item').length,
-    fonts: {
-      cinzelDecorative: document.fonts.check('700 32px "Cinzel Decorative"'),
-      cormorant: document.fonts.check('500 24px "Cormorant Garamond"'),
-      manrope: document.fonts.check('600 16px "Manrope"'),
-    },
+    fonts: Array.from(document.fonts)
+      .filter((face) => /Cinzel|Cormorant|Manrope|Pinyon/.test(face.family))
+      .map((face) => ({ family: face.family, weight: face.weight, style: face.style, status: face.status })),
     brokenImages: images.filter((img) => img.complete && img.naturalWidth === 0).map((img) => img.getAttribute('src')).slice(0, 10),
     bodyBg: getComputedStyle(document.body).backgroundColor,
     stylesLoaded: getComputedStyle(document.querySelector('.hero')).position,
