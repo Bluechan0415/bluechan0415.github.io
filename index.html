@@ -1,0 +1,1680 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#07080a" />
+    <meta name="color-scheme" content="dark" />
+    <title>FLANDRE — Sanctuaire de l'Apôtre | An Azur Lane Fan Shrine</title>
+    <meta
+      name="description"
+      content="A fan-made shrine to Flandre, the Vichya Dominion's little apostle: a curated art gallery, her story, her words, and a candlelit altar."
+    />
+    <meta name="author" content="A fan shrine for MNF Flandre" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Sanctuaire de l'Apôtre" />
+    <meta property="og:title" content="FLANDRE — Sanctuaire de l'Apôtre" />
+    <meta
+      property="og:description"
+      content="A fan-made shrine to Flandre, the Vichya Dominion's little apostle. Art, words, and candlelight for the Commander's most devoted servant."
+    />
+    <meta property="og:image" content="assets/images/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Flandre, the little apostle of the Vichya Dominion." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="FLANDRE — Sanctuaire de l'Apôtre" />
+    <meta
+      name="twitter:description"
+      content="A fan-made shrine to Flandre, the Vichya Dominion's little apostle. Art, words, and candlelight."
+    />
+    <meta name="twitter:image" content="assets/images/og.jpg" />
+    <link rel="icon" type="image/svg+xml" href="assets/ornaments/favicon.svg" />
+    <link rel="preload" as="image" href="assets/images/hero.jpg" media="(min-width: 721px)" fetchpriority="high" />
+    <link rel="preload" as="image" href="assets/images/hero-mobile.jpg" media="(max-width: 720px)" fetchpriority="high" />
+    <script>
+      (function () {
+        var link = document.createElement('link');
+        link.rel = 'stylesheet';
+        link.href = location.protocol === 'file:' ? 'assets/fonts/fonts-inline.css' : 'assets/fonts/fonts.css';
+        document.head.appendChild(link);
+      })();
+    </script>
+    <noscript><link rel="stylesheet" href="assets/fonts/fonts.css" /></noscript>
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      document.documentElement.classList.remove('no-js');
+      document.documentElement.classList.add('js');
+      window.setTimeout(function () {
+        if (!window.__flandreReady) {
+          document.documentElement.classList.remove('js');
+          document.documentElement.classList.add('no-js');
+        }
+      }, 2600);
+    </script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header" id="site-header">
+      <div class="site-header__inner">
+        <a class="brand" href="#top" aria-label="Flandre — Sanctuaire de l'Apôtre, back to top">
+          <img class="brand__crest" src="assets/ornaments/crest.svg" alt="" width="38" height="44" />
+          <span class="brand__text">
+            <span class="brand__name">FLANDRE</span>
+            <span class="brand__sub">Sanctuaire de l'Apôtre</span>
+          </span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary">
+          <a class="nav-link" href="#apostle">The Apostle</a>
+          <a class="nav-link" href="#relics">The Relics</a>
+          <a class="nav-link" href="#vow">The Vow</a>
+          <a class="nav-link" href="#sanctuary">The Sanctuary</a>
+          <a class="nav-link" href="#chronicle">The Chronicle</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            class="icon-button sound-toggle"
+            id="sound-toggle"
+            type="button"
+            aria-pressed="false"
+            aria-label="Hymn off. Play ambient hymn."
+            title="Ambient hymn"
+          >
+            <svg class="sound-toggle__icon sound-toggle__icon--on" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 9.5v5h3.6L13 19V5L7.6 9.5H4Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+              <path d="M16 9c1.2 1.7 1.2 4.3 0 6M18.6 6.6c2.4 3 2.4 7.8 0 10.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+            </svg>
+            <svg class="sound-toggle__icon sound-toggle__icon--off" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 9.5v5h3.6L13 19V5L7.6 9.5H4Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+              <path d="m16.5 9.5 4.5 5m0-5-4.5 5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+            </svg>
+            <span class="sound-toggle__label" id="sound-toggle-label">Hymn</span>
+          </button>
+          <button
+            class="icon-button menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Open menu"
+          >
+            <span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <img class="mobile-menu__rose" src="assets/ornaments/rose-window.svg" alt="" aria-hidden="true" />
+      <nav class="mobile-menu__nav" aria-label="Mobile">
+        <a class="mobile-menu__link" href="#apostle"><span class="mobile-menu__num">I</span>The Apostle</a>
+        <a class="mobile-menu__link" href="#relics"><span class="mobile-menu__num">II</span>The Relics</a>
+        <a class="mobile-menu__link" href="#vow"><span class="mobile-menu__num">III</span>The Vow</a>
+        <a class="mobile-menu__link" href="#sanctuary"><span class="mobile-menu__num">IV</span>The Sanctuary</a>
+        <a class="mobile-menu__link" href="#chronicle"><span class="mobile-menu__num">V</span>The Chronicle</a>
+      </nav>
+      <div class="mobile-menu__foot">
+        <img src="assets/ornaments/fleur.svg" alt="" width="18" height="27" />
+        <p lang="la">Ora pro nobis.</p>
+      </div>
+    </div>
+
+    <main id="main">
+      <!-- ============================== HERO ============================== -->
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero__media" aria-hidden="true">
+          <picture>
+            <source media="(max-width: 720px)" srcset="assets/images/hero-mobile.jpg" />
+            <img
+              class="hero__img"
+              id="hero-image"
+              src="assets/images/hero.jpg"
+              alt="Flandre sits hugging her knees in a bright blue-violet hall, her white coat, hat, and red bow catching the light."
+              width="2000"
+              height="1125"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </picture>
+        </div>
+        <div class="hero__veil" aria-hidden="true"></div>
+        <div class="hero__glow hero__glow--one" aria-hidden="true"></div>
+        <div class="hero__glow hero__glow--two" aria-hidden="true"></div>
+        <img class="hero__halo" src="assets/ornaments/halo-ring.svg" alt="" aria-hidden="true" />
+        <img class="hero__rose" src="assets/ornaments/rose-window.svg" alt="" aria-hidden="true" />
+        <div class="hero__motes" id="hero-motes" aria-hidden="true"></div>
+
+        <div class="hero__inner">
+          <div class="hero__content">
+            <p class="eyebrow hero__eyebrow">
+              <span class="eyebrow__line" aria-hidden="true"></span>
+              An unofficial fan shrine <span class="dot" aria-hidden="true">·</span> Vichya Dominion
+              <span class="dot" aria-hidden="true">·</span> PR6
+            </p>
+            <h1 class="hero__title" id="hero-title" aria-label="FLANDRE">
+              <span class="hero__letters" aria-hidden="true">
+                <span style="--i: 0">F</span><span style="--i: 1">L</span><span style="--i: 2">A</span><span style="--i: 3">N</span><span style="--i: 4">D</span><span style="--i: 5">R</span><span style="--i: 6">E</span>
+              </span>
+            </h1>
+            <p class="hero__script" lang="fr">L'Apôtre de la Grâce</p>
+            <p class="hero__subtitle">A candlelit shrine for the young apostle of Vichya.</p>
+            <p class="hero__lead">
+              She praises you, serves you, and would not hesitate to offer her life. Even play, she treats as sacred
+              duty — yet deep in her heart, another feeling is already stirring.
+            </p>
+            <div class="hero__actions">
+              <a class="button button--gold" href="#relics">
+                <span>Enter the Relics</span>
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </a>
+              <a class="button button--ghost" href="#apostle"><span>Meet the Apostle</span></a>
+            </div>
+          </div>
+
+          <div class="hero__meta">
+            <div class="hero__meta-left">
+              <dl class="hero__stats" aria-label="Flandre at a glance">
+                <div><dt>Faction</dt><dd>Vichya Dominion</dd></div>
+                <div><dt>Hull</dt><dd>Battleship</dd></div>
+                <div><dt>Rarity</dt><dd>Priority · PR6</dd></div>
+                <div><dt>Debut</dt><dd>13 July 2023</dd></div>
+              </dl>
+              <a
+                class="hero__credit"
+                href="https://www.pixiv.net/artworks/146873472"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Artwork: yu_hydra <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <a class="hero__scroll" href="#apostle" aria-label="Scroll to The Apostle">
+              <span class="hero__scroll-line" aria-hidden="true"></span>
+              <span class="hero__scroll-text">Descend</span>
+            </a>
+          </div>
+        </div>
+        <div class="hero__vignette" aria-hidden="true"></div>
+      </section>
+
+      <!-- ============================== MARQUEE ============================== -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <div class="marquee__group">
+            <span>Praise the Apostle</span><span class="marquee__star">✦</span>
+            <span>MNF Flandre</span><span class="marquee__star">✦</span>
+            <span>Vichya Dominion</span><span class="marquee__star">✦</span>
+            <span>Priority Ship VI</span><span class="marquee__star">✦</span>
+            <span>If Love is a Sin, Thou Art Forgiven</span><span class="marquee__star">✦</span>
+            <span lang="la">Ora pro nobis</span><span class="marquee__star">✦</span>
+          </div>
+          <div class="marquee__group">
+            <span>Praise the Apostle</span><span class="marquee__star">✦</span>
+            <span>MNF Flandre</span><span class="marquee__star">✦</span>
+            <span>Vichya Dominion</span><span class="marquee__star">✦</span>
+            <span>Priority Ship VI</span><span class="marquee__star">✦</span>
+            <span>If Love is a Sin, Thou Art Forgiven</span><span class="marquee__star">✦</span>
+            <span lang="la">Ora pro nobis</span><span class="marquee__star">✦</span>
+          </div>
+        </div>
+      </div>
+      <p class="sr-only">Praise the apostle. MNF Flandre. Vichya Dominion. Priority Ship VI. If Love is a Sin, Thou Art Forgiven. <span lang="la">Ora pro nobis.</span></p>
+
+      <!-- ============================== APOSTLE ============================== -->
+      <section class="section section--apostle" id="apostle" aria-labelledby="apostle-title">
+        <img class="section-rose section-rose--apostle" src="assets/ornaments/rose-window.svg" alt="" aria-hidden="true" />
+        <div class="container">
+          <header class="section-head" data-reveal>
+            <p class="kicker"><span class="kicker__num">I</span><span class="kicker__label">The Apostle</span></p>
+            <h2 class="section-title" id="apostle-title">A Faith That <em>Wears Wings</em></h2>
+            <p class="section-lede">
+              A special-plan ship of the Vichya Dominion, a young apostle who looks up to the Commander with a devotion
+              so complete it becomes its own language.
+            </p>
+          </header>
+
+          <div class="apostle__grid">
+            <div class="apostle__portrait" data-reveal>
+              <figure class="portrait">
+                <img class="portrait__halo" src="assets/ornaments/halo-ring.svg" alt="" aria-hidden="true" />
+                <div class="portrait__frame">
+                  <span class="frame-corner frame-corner--tl" aria-hidden="true"></span>
+                  <span class="frame-corner frame-corner--tr" aria-hidden="true"></span>
+                  <span class="frame-corner frame-corner--bl" aria-hidden="true"></span>
+                  <span class="frame-corner frame-corner--br" aria-hidden="true"></span>
+                  <img
+                    class="portrait__img"
+                    src="assets/images/featured-skin.jpg"
+                    alt="Official skin artwork of Flandre in a black frilled maid dress and white apron, fallen on a café floor with a broom and a spill, tears in her eyes."
+                    width="1000"
+                    height="1500"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <figcaption>
+                  <span class="portrait__caption-label">Featured skin</span>
+                  <span class="portrait__caption-title">“If Love is a Sin, Thou Art Forgiven”</span>
+                  <span class="portrait__caption-credit">
+                    Art by NAMYO <span aria-hidden="true">·</span>
+                    <a
+                      href="https://x.com/AzurLane_EN/status/1738544995106488454"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >official announcement <span aria-hidden="true">↗</span></a
+                    >
+                  </span>
+                </figcaption>
+              </figure>
+            </div>
+
+            <div class="apostle__text" data-reveal>
+              <p class="dropcap">
+                Flandre is a special-plan ship of the Vichya Dominion: a young apostle who regards the Commander as the
+                one she was made to serve. She praises you, serves you, and would not hesitate to offer her life. Her
+                devotion is not a burden she carries; it is the shape of her whole heart.
+              </p>
+              <p class="aside-note">
+                In <em>The Fool's Scales</em>, the Tribunal built her as a plan ship and a hidden ace. The shrine keeps
+                her as an apostle.
+              </p>
+              <p>
+                She came to the dock in July 2023 as a battleship of the sixth Priority Ship program, her white coat and
+                haloed rigging carrying the gravity of a sacred office. Yet the official record leaves one door ajar:
+                even her play is a sacred duty, and beneath it another feeling is already stirring.
+              </p>
+              <p>
+                This shrine gathers the many faces of that feeling: the apostle at prayer, the maid in small penance,
+                the girl who laughs under a cloudless sky, and the servant who asks, very quietly, whether she is still
+                loved when she fails.
+              </p>
+
+              <blockquote class="pullquote">
+                <p>“My body, and the power hidden within it, serve no other purpose than to fulfill my sacred duties.”</p>
+                <cite>Flandre, official English self-introduction</cite>
+              </blockquote>
+
+              <ul class="tenets" aria-label="The three vows of the apostle">
+                <li>
+                  <span class="tenets__num" aria-hidden="true">I</span>
+                  <h3>Praise</h3>
+                  <p>She praises you.</p>
+                </li>
+                <li>
+                  <span class="tenets__num" aria-hidden="true">II</span>
+                  <h3>Serve</h3>
+                  <p>She serves you.</p>
+                </li>
+                <li>
+                  <span class="tenets__num" aria-hidden="true">III</span>
+                  <h3>Offer</h3>
+                  <p>She would not hesitate to offer her life.</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="facts" data-reveal>
+            <div class="facts__head">
+              <p class="kicker kicker--small"><span class="kicker__label">The Record</span></p>
+              <h3 class="facts__title">Who she is, in the ledger of the fleet.</h3>
+            </div>
+            <dl class="facts__grid">
+              <div><dt>Name</dt><dd>MNF Flandre <span class="cjk" lang="zh-Hans">弗兰德尔</span> <span class="cjk" lang="ja">フランドル</span></dd></div>
+              <div><dt>Faction</dt><dd>Vichya Dominion</dd></div>
+              <div><dt>Hull</dt><dd>Alsace-class battleship <span class="facts__note">Plan 1</span></dd></div>
+              <div><dt>Rarity</dt><dd>Priority Ship · PR6</dd></div>
+              <div><dt>Artist</dt><dd>NAMYO</dd></div>
+              <div><dt>Voice</dt><dd>Kyoka Moriya <span class="cjk" lang="ja">守屋亨香</span></dd></div>
+              <div><dt>Debut</dt><dd>13 July 2023</dd></div>
+              <div><dt>Attire</dt><dd>“If Love is a Sin, Thou Art Forgiven” <span class="facts__note">December 2023</span></dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== RELICS / GALLERY ============================== -->
+      <section class="section section--relics" id="relics" aria-labelledby="relics-title">
+        <img class="section-rose section-rose--relics" src="assets/ornaments/rose-window.svg" alt="" aria-hidden="true" />
+        <div class="container">
+          <header class="section-head section-head--dark" data-reveal>
+            <p class="kicker kicker--dark"><span class="kicker__num">II</span><span class="kicker__label">The Relics</span></p>
+            <h2 class="section-title section-title--ink" id="relics-title">Icons of <em>the Apostle</em></h2>
+            <p class="section-lede section-lede--ink">
+              Official art, the forgiven attire, and fan works gathered from across the fleet. Every image links back to
+              its artist and original source.
+            </p>
+          </header>
+
+          <div class="gallery-bar" data-reveal>
+            <div class="filters" role="group" aria-label="Filter artworks by category">
+              <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">
+                All <span class="filter-btn__count" data-count-for="all">20</span>
+              </button>
+              <button class="filter-btn" type="button" data-filter="official" aria-pressed="false">
+                Official <span class="filter-btn__count" data-count-for="official">6</span>
+              </button>
+              <button class="filter-btn" type="button" data-filter="skin" aria-pressed="false">
+                Skin <span class="filter-btn__count" data-count-for="skin">3</span>
+              </button>
+              <button class="filter-btn" type="button" data-filter="fanart" aria-pressed="false">
+                Fan Art <span class="filter-btn__count" data-count-for="fanart">11</span>
+              </button>
+            </div>
+            <p class="gallery-bar__note">
+              <img src="assets/ornaments/fleur.svg" alt="" width="13" height="20" aria-hidden="true" />
+              Click any artwork to open the illuminated viewer.
+            </p>
+          </div>
+          <p class="sr-only" id="gallery-status" role="status" aria-live="polite">Showing all 20 artworks.</p>
+          <noscript>
+            <p class="noscript-note">
+              The artwork viewer and candle altar need JavaScript; the words and pictures are still here. Every work is
+              shown below, with its artist and a link to the original source.
+            </p>
+          </noscript>
+
+          <div class="gallery-grid" id="gallery-grid">
+            <figure
+              class="art-card"
+              data-slug="official-base"
+              data-category="official"
+              data-title="MNF Flandre — Default"
+              data-artist="NAMYO"
+              data-caption="The official design of the Vichya Dominion&#39;s young apostle, drawn by NAMYO."
+              data-source-label="Azur Lane / Bilibili Wiki"
+              data-source-url="https://wiki.biligame.com/blhx/%E5%BC%97%E5%85%B0%E5%BE%B7%E5%B0%94"
+              data-post-url=""
+              data-full="assets/images/full/official-base.jpg"
+              data-thumb="assets/images/thumbs/official-base.jpg"
+              data-alt="Official full-body artwork of Flandre: silver-white low twintails, white coat and hat, white high-leg leotard, black thighhighs with garters, black boots, and wing-like rigging behind her."
+              data-width="1308"
+              data-height="1600"
+            >
+              <button
+                class="art-card__btn"
+                type="button"
+                aria-label="View “MNF Flandre — Default” by NAMYO in the artwork viewer"
+              >
+                <span class="art-card__frame">
+                  <img
+                    class="art-card__img"
+                    src="assets/images/thumbs/official-base.jpg"
+                    alt="Official full-body artwork of Flandre: silver-white low twintails, white coat and hat, white high-leg leotard, black thighhighs with garters, black boots, and wing-like rigging behind her."
+                    width="1308"
+                    height="1600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              </button>
+              <figcaption class="art-card__cap">
+                <span class="art-card__meta">
+                  <span class="art-card__index">01</span>
+                  <span class="art-card__cat">Official</span>
+                </span>
+                <span class="art-card__title">MNF Flandre — Default</span>
+                <span class="art-card__artist">Art by NAMYO</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="art-card"
+              data-slug="official-rigging"
+              data-category="official"
+              data-title="The Apostle&#39;s Rigging"
+              data-artist="NAMYO"
+              data-caption="A ship-introduction visual from the eighth of July, 2023: the apostle and her wings of steel."
+              data-source-label="Azur Lane Official (X)"
+              data-source-url="https://x.com/azurlane_staff/status/1677572765627609088"
+              data-post-url=""
+              data-full="assets/images/full/official-rigging.jpg"
+              data-thumb="assets/images/thumbs/official-rigging.jpg"
+              data-alt="Official ship-introduction visual of Flandre in her white coat and hat, her winged battleship rigging behind her."
+              data-width="1422"
+              data-height="925"
+            >
+              <button
+                class="art-card__btn"
+                type="button"
+                aria-label="View “The Apostle&#39;s Rigging” by NAMYO in the artwork viewer"
+              >
+                <span class="art-card__frame">
+                  <img
+                    class="art-card__img"
+                    src="assets/images/thumbs/official-rigging.jpg"
+                    alt="Official ship-introduction visual of Flandre in her white coat and hat, her winged battleship rigging behind her."
+                    width="1422"
+                    height="925"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              </button>
+              <figcaption class="art-card__cap">
+                <span class="art-card__meta">
+                  <span class="art-card__index">02</span>
+                  <span class="art-card__cat">Official</span>
+                </span>
+                <span class="art-card__title">The Apostle&#39;s Rigging</span>
+                <span class="art-card__artist">Art by NAMYO</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="art-card"
+              data-slug="official-debut-square"
+              data-category="official"
+              data-title="Debut Portrait"
+              data-artist="NAMYO"
+              data-caption="The debut announcement portrait, shared with the Commander before her maiden voyage."
+              data-source-label="Azur Lane Official (X)"
+              data-source-url="https://x.com/azurlane_staff/status/1677572765627609088"
+              data-post-url=""
+              data-full="assets/images/full/official-debut-square.jpg"
+              data-thumb="assets/images/thumbs/official-debut-square.jpg"
+              data-alt="Square official portrait of Flandre standing in her white coat and hat, smiling slightly, with her rigging behind her."
+              data-width="1082"
+              data-height="1082"
+            >
+              <button
+                class="art-card__btn"
+                type="button"
+                aria-label="View “Debut Portrait” by NAMYO in the artwork viewer"
+              >
+                <span class="art-card__frame">
+                  <img
+                    class="art-card__img"
+                    src="assets/images/thumbs/official-debut-square.jpg"
+                    alt="Square official portrait of Flandre standing in her white coat and hat, smiling slightly, with her rigging behind her."
+                    width="1082"
+                    height="1082"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              </button>
+              <figcaption class="art-card__cap">
+                <span class="art-card__meta">
+                  <span class="art-card__index">03</span>
+                  <span class="art-card__cat">Official</span>
+                </span>
+                <span class="art-card__title">Debut Portrait</span>
+                <span class="art-card__artist">Art by NAMYO</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="art-card"
+              data-slug="official-keyvisual"
+              data-category="official"
+              data-title="Maiden Voyage"
+              data-artist="NAMYO"
+              data-caption="“MNF Flandre is preparing her maiden voyage and she will grace your dock in the near future, Commander.”"
+              data-source-label="Azur Lane Official (X)"
+              data-source-url="https://x.com/AzurLane_EN/status/1677573231547412481"
+              data-post-url=""
+              data-full="assets/images/full/official-keyvisual.jpg"
+              data-thumb="assets/images/thumbs/official-keyvisual.jpg"
+              data-alt="Wide official debut key visual of Flandre in her white coat and hat, her winged rigging framing the scene."
+              data-width="1600"
+              data-height="837"
+            >
+              <button
+                class="art-card__btn"
+                type="button"
+                aria-label="View “Maiden Voyage” by NAMYO in the artwork viewer"
+              >
+                <span class="art-card__frame">
+                  <img
+                    class="art-card__img"
+                    src="assets/images/thumbs/official-keyvisual.jpg"
+                    alt="Wide official debut key visual of Flandre in her white coat and hat, her winged rigging framing the scene."
+                    width="1600"
+                    height="837"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              </button>
+              <figcaption class="art-card__cap">
+                <span class="art-card__meta">
+                  <span class="art-card__index">04</span>
+                  <span class="art-card__cat">Official</span>
+                </span>
+                <span class="art-card__title">Maiden Voyage</span>
+                <span class="art-card__artist">Art by NAMYO</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="art-card"
+              data-slug="official-expressions"
+              data-category="official"
+              data-title="Expressions of Devotion"
+              data-artist="NAMYO"
+              data-caption="A small catechism of feeling: every face the apostle has shown her Commander."
+              data-source-label="Azur Lane Official (X)"
+              data-source-url="https://x.com/azurlane_staff/status/1677572765627609088"
+              data-post-url=""
+              data-full="assets/images/full/official-expressions.jpg"
+              data-thumb="assets/images/thumbs/official-expressions.jpg"
+              data-alt="Official expression sheet: Flandre&#39;s face in a range of moods, from a bright open smile and a blush to closed eyes and a furrowed brow."
+              data-width="480"
+              data-height="701"
+            >
+              <button
+                class="art-card__btn"
+                type="button"
+                aria-label="View “Expressions of Devotion” by NAMYO in the artwork viewer"
+              >
+                <span class="art-card__frame">
+                  <img
+                    class="art-card__img"
+                    src="assets/images/thumbs/official-expressions.jpg"
+                    alt="Official expression sheet: Flandre&#39;s face in a range of moods, from a bright open smile and a blush to closed eyes and a furrowed brow."
+                    width="480"
+                    height="701"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              </button>
+              <figcaption class="art-card__cap">
+                <span class="art-card__meta">
+                  <span class="art-card__index">05</span>
+                  <span class="art-card__cat">Official</span>
+                </span>
+                <span class="art-card__title">Expressions of Devotion</span>
+                <span class="art-card__artist">Art by NAMYO</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="art-card"
+              data-slug="official-concept"
+              data-category="official"
+              data-title="Design of the Apostle"
+              data-artist="NAMYO"
+              data-caption="The artist&#39;s own design study: the coat, the halo of rigging, and the quiet posture of service."
+              data-source-label="NAMYO (X)"
+              data-source-url="https://x.com/NAMYOooo/status/1679348679151607808"
+              data-post-url=""
+              data-full="assets/images/full/official-concept.jpg"
+              data-thumb="assets/images/thumbs/official-concept.jpg"
+              data-alt="NAMYO&#39;s official concept sheet: Flandre floats against a white background in a long white coat over a white leotard, black thighhighs, and garter straps."
+              data-width="1600"
+              data-height="642"
+            >
+              <button
+                class="art-card__btn"
+                type="button"
+                aria-label="View “Design of the Apostle” by NAMYO in the artwork viewer"
+              >
+                <span class="art-card__frame">
+                  <img
+                    class="art-card__img"
+                    src="assets/images/thumbs/official-concept.jpg"
+                    alt="NAMYO&#39;s official concept sheet: Flandre floats against a white background in a long white coat over a white leotard, black thighhighs, and garter straps."
+                    width="1600"
+                    height="642"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              </button>
+              <figcaption class="art-card__cap">
+                <span class="art-card__meta">
+                  <span class="art-card__index">06</span>
+                  <span class="art-card__cat">Official</span>
+                </span>
+                <span class="art-card__title">Design of the Apostle</span>
+                <span class="art-card__artist">Art by NAMYO</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="art-card"
+              data-slug="skin-forgiven"
+              data-category="skin"
+              data-title="If Love is a Sin, Thou Art Forgiven"
+              data-artist="NAMYO"
+              data-caption="The maid attire for the skin “If Love is a Sin, Thou Art Forgiven,” released in December 2023."
+              data-source-label="Azur Lane / Bilibili Wiki"
+              data-source-url="https://wiki.biligame.com/blhx/%E5%BC%97%E5%85%B0%E5%BE%B7%E5%B0%94"
+              data-post-url=""
+              data-full="assets/images/full/skin-forgiven.jpg"
+              data-thumb="assets/images/thumbs/skin-forgiven.jpg"
+              data-alt="Official skin artwork of Flandre in a black frilled maid dress and white apron, fallen on a café floor with a broom and a spill, tears in her eyes."
+              data-width="1000"
+              data-height="1500"
+            >
+              <button
+                class="art-card__btn"
+                type="button"
+                aria-label="View “If Love is a Sin, Thou Art Forgiven” by NAMYO in the artwork viewer"
+              >
+                <span class="art-card__frame">
+                  <img
+                    class="art-card__img"
+                    src="assets/images/thumbs/skin-forgiven.jpg"
+                    alt="Official skin artwork of Flandre in a black frilled maid dress and white apron, fallen on a café floor with a broom and a spill, tears in her eyes."
+                    width="1000"
+                    height="1500"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              </button>
+              <figcaption class="art-card__cap">
+                <span class="art-card__meta">
+                  <span class="art-card__index">07</span>
+                  <span class="art-card__cat">Skin</span>
+                </span>
+                <span class="art-card__title">If Love is a Sin, Thou Art Forgiven</span>
+                <span class="art-card__artist">Art by NAMYO</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="art-card"
+              data-slug="skin-promo-one"
+              data-category="skin"
+              data-title="The Forgiven"
+              data-artist="NAMYO"
+              data-caption="“Do you still like me... even though I can&#39;t perform my sacred mission...?”"
+              data-source-label="Azur Lane Official (X)"
+              data-source-url="https://x.com/AzurLane_EN/status/1738544995106488454"
+              data-post-url=""
+              data-full="assets/images/full/skin-promo-one.jpg"
+              data-thumb="assets/images/thumbs/skin-promo-one.jpg"
+              data-alt="Official promotional visual for Flandre&#39;s maid skin, If Love is a Sin, Thou Art Forgiven: Flandre in her black-and-white maid dress, tearful and flustered."
+              data-width="1198"
+              data-height="1599"
+            >
+              <button
+                class="art-card__btn"
+                type="button"
+                aria-label="View “The Forgiven” by NAMYO in the artwork viewer"
+              >
+                <span class="art-card__frame">
+                  <img
+                    class="art-card__img"
+                    src="assets/images/thumbs/skin-promo-one.jpg"
+                    alt="Official promotional visual for Flandre&#39;s maid skin, If Love is a Sin, Thou Art Forgiven: Flandre in her black-and-white maid dress, tearful and flustered."
+                    width="1198"
+                    height="1599"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              </button>
+              <figcaption class="art-card__cap">
+                <span class="art-card__meta">
+                  <span class="art-card__index">08</span>
+                  <span class="art-card__cat">Skin</span>
+                </span>
+                <span class="art-card__title">The Forgiven</span>
+                <span class="art-card__artist">Art by NAMYO</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="art-card"
+              data-slug="skin-promo-two"
+              data-category="skin"
+              data-title="A Small Penance"
+              data-artist="NAMYO"
+              data-caption="A second official face of the same tender penance."
+              data-source-label="Azur Lane Official (X)"
+              data-source-url="https://x.com/AzurLane_EN/status/1738544995106488454"
+              data-post-url=""
+              data-full="assets/images/full/skin-promo-two.jpg"
+              data-thumb="assets/images/thumbs/skin-promo-two.jpg"
+              data-alt="Official promotional visual for Flandre&#39;s maid skin, If Love is a Sin, Thou Art Forgiven: Flandre in her maid headdress, blushing and tearful."
+              data-width="1198"
+              data-height="1599"
+            >
+              <button
+                class="art-card__btn"
+                type="button"
+                aria-label="View “A Small Penance” by NAMYO in the artwork viewer"
+              >
+                <span class="art-card__frame">
+                  <img
+                    class="art-card__img"
+                    src="assets/images/thumbs/skin-promo-two.jpg"
+                    alt="Official promotional visual for Flandre&#39;s maid skin, If Love is a Sin, Thou Art Forgiven: Flandre in her maid headdress, blushing and tearful."
+                    width="1198"
+                    height="1599"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              </button>
+              <figcaption class="art-card__cap">
+                <span class="art-card__meta">
+                  <span class="art-card__index">09</span>
+                  <span class="art-card__cat">Skin</span>
+                </span>
+                <span class="art-card__title">A Small Penance</span>
+                <span class="art-card__artist">Art by NAMYO</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="art-card"
+              data-slug="apostle-at-rest"
+              data-category="fanart"
+              data-title="The Apostle at Rest"
+              data-artist="yu_hydra"
+              data-caption="Between prayers, a rare stillness: the apostle rests in shadow, still dressed for service."
+              data-source-label="Pixiv"
+              data-source-url="https://www.pixiv.net/artworks/146873472"
+              data-post-url="https://safebooru.donmai.us/posts/11804153"
+              data-full="assets/images/full/apostle-at-rest.jpg"
+              data-thumb="assets/images/thumbs/apostle-at-rest.jpg"
+              data-alt="Flandre sits hugging her knees in a bright blue-violet hall, her white coat, hat, and red bow catching the light."
+              data-width="1600"
+              data-height="900"
+            >
+              <button
+                class="art-card__btn"
+                type="button"
+                aria-label="View “The Apostle at Rest” by yu_hydra in the artwork viewer"
+              >
+                <span class="art-card__frame">
+                  <img
+                    class="art-card__img"
+                    src="assets/images/thumbs/apostle-at-rest.jpg"
+                    alt="Flandre sits hugging her knees in a bright blue-violet hall, her white coat, hat, and red bow catching the light."
+                    width="1600"
+                    height="900"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              </button>
+              <figcaption class="art-card__cap">
+                <span class="art-card__meta">
+                  <span class="art-card__index">10</span>
+                  <span class="art-card__cat">Fan Art</span>
+                </span>
+                <span class="art-card__title">The Apostle at Rest</span>
+                <span class="art-card__artist">Art by yu_hydra</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="art-card"
+              data-slug="prayer-before-dust"
+              data-category="fanart"
+              data-title="A Prayer Before the Dust Settles"
+              data-artist="nayqws"
+              data-caption="A quiet maid, a quiet floor, and a smile that asks for nothing but to serve."
+              data-source-label="Pixiv"
+              data-source-url="https://www.pixiv.net/artworks/115243409"
+              data-post-url="https://safebooru.donmai.us/posts/7182422"
+              data-full="assets/images/full/prayer-before-dust.jpg"
+              data-thumb="assets/images/thumbs/prayer-before-dust.jpg"
+              data-alt="In a maid dress and white tights, Flandre sits on the floor holding the hem of her skirt, a red ribbon in her braid, smiling gently."
+              data-width="1083"
+              data-height="1600"
+            >
+              <button
+                class="art-card__btn"
+                type="button"
+                aria-label="View “A Prayer Before the Dust Settles” by nayqws in the artwork viewer"
+              >
+                <span class="art-card__frame">
+                  <img
+                    class="art-card__img"
+                    src="assets/images/thumbs/prayer-before-dust.jpg"
+                    alt="In a maid dress and white tights, Flandre sits on the floor holding the hem of her skirt, a red ribbon in her braid, smiling gently."
+                    width="1083"
+                    height="1600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              </button>
+              <figcaption class="art-card__cap">
+                <span class="art-card__meta">
+                  <span class="art-card__index">11</span>
+                  <span class="art-card__cat">Fan Art</span>
+                </span>
+                <span class="art-card__title">A Prayer Before the Dust Settles</span>
+                <span class="art-card__artist">Art by nayqws</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="art-card"
+              data-slug="not-yet-worthy"
+              data-category="fanart"
+              data-title="Not Yet Worthy"
+              data-artist="tsuri_pi"
+              data-caption="The weight of a small mistake, rendered in tears and white stockings."
+              data-source-label="Pixiv"
+              data-source-url="https://www.pixiv.net/artworks/115110936"
+              data-post-url="https://safebooru.donmai.us/posts/7092678"
+              data-full="assets/images/full/not-yet-worthy.jpg"
+              data-thumb="assets/images/thumbs/not-yet-worthy.jpg"
+              data-alt="Flandre, dressed as a maid, sits on the floor with a tearful, wobbly smile, white tights and a red bow."
+              data-width="1131"
+              data-height="1600"
+            >
+              <button
+                class="art-card__btn"
+                type="button"
+                aria-label="View “Not Yet Worthy” by tsuri_pi in the artwork viewer"
+              >
+                <span class="art-card__frame">
+                  <img
+                    class="art-card__img"
+                    src="assets/images/thumbs/not-yet-worthy.jpg"
+                    alt="Flandre, dressed as a maid, sits on the floor with a tearful, wobbly smile, white tights and a red bow."
+                    width="1131"
+                    height="1600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              </button>
+              <figcaption class="art-card__cap">
+                <span class="art-card__meta">
+                  <span class="art-card__index">12</span>
+                  <span class="art-card__cat">Fan Art</span>
+                </span>
+                <span class="art-card__title">Not Yet Worthy</span>
+                <span class="art-card__artist">Art by tsuri_pi</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="art-card"
+              data-slug="spilled-light"
+              data-category="fanart"
+              data-title="Spilled Light"
+              data-artist="lump_saury"
+              data-caption="A little disaster, a great deal of light—and an apostle still trying to clean it up."
+              data-source-label="Pixiv"
+              data-source-url="https://www.pixiv.net/artworks/114506779"
+              data-post-url="https://safebooru.donmai.us/posts/7015487"
+              data-full="assets/images/full/spilled-light.jpg"
+              data-thumb="assets/images/thumbs/spilled-light.jpg"
+              data-alt="Seen from the side, Flandre in her maid dress sits on the floor beside a sparkling spill, tears welling in her eyes."
+              data-width="1600"
+              data-height="1338"
+            >
+              <button
+                class="art-card__btn"
+                type="button"
+                aria-label="View “Spilled Light” by lump_saury in the artwork viewer"
+              >
+                <span class="art-card__frame">
+                  <img
+                    class="art-card__img"
+                    src="assets/images/thumbs/spilled-light.jpg"
+                    alt="Seen from the side, Flandre in her maid dress sits on the floor beside a sparkling spill, tears welling in her eyes."
+                    width="1600"
+                    height="1338"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              </button>
+              <figcaption class="art-card__cap">
+                <span class="art-card__meta">
+                  <span class="art-card__index">13</span>
+                  <span class="art-card__cat">Fan Art</span>
+                </span>
+                <span class="art-card__title">Spilled Light</span>
+                <span class="art-card__artist">Art by lump_saury</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="art-card"
+              data-slug="bucket-of-sorrows"
+              data-category="fanart"
+              data-title="The Bucket of Small Sorrows"
+              data-artist="tokeitaku"
+              data-caption="Even the smallest task becomes a sacred ordeal when the heart is too earnest."
+              data-source-label="Pixiv"
+              data-source-url="https://www.pixiv.net/artworks/123236618"
+              data-post-url="https://safebooru.donmai.us/posts/8276684"
+              data-full="assets/images/full/bucket-of-sorrows.jpg"
+              data-thumb="assets/images/thumbs/bucket-of-sorrows.jpg"
+              data-alt="In a maid dress, Flandre holds a wooden bucket and looks up with brimming eyes and a light blush."
+              data-width="1600"
+              data-height="1600"
+            >
+              <button
+                class="art-card__btn"
+                type="button"
+                aria-label="View “The Bucket of Small Sorrows” by tokeitaku in the artwork viewer"
+              >
+                <span class="art-card__frame">
+                  <img
+                    class="art-card__img"
+                    src="assets/images/thumbs/bucket-of-sorrows.jpg"
+                    alt="In a maid dress, Flandre holds a wooden bucket and looks up with brimming eyes and a light blush."
+                    width="1600"
+                    height="1600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              </button>
+              <figcaption class="art-card__cap">
+                <span class="art-card__meta">
+                  <span class="art-card__index">14</span>
+                  <span class="art-card__cat">Fan Art</span>
+                </span>
+                <span class="art-card__title">The Bucket of Small Sorrows</span>
+                <span class="art-card__artist">Art by tokeitaku</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="art-card"
+              data-slug="commanders-hands"
+              data-category="fanart"
+              data-title="Commander&#39;s Hands"
+              data-artist="zzo (chorizzzzo)"
+              data-caption="A small rebellion: the apostle, caught between obedience and a pinch she did not pray for."
+              data-source-label="X (Twitter)"
+              data-source-url="https://x.com/chorizzzzo/status/1701387545773556067"
+              data-post-url="https://safebooru.donmai.us/posts/6689963"
+              data-full="assets/images/full/commanders-hands.jpg"
+              data-thumb="assets/images/thumbs/commanders-hands.jpg"
+              data-alt="The Commander pinches a blushing Flandre&#39;s cheek; she raises both hands, eyes wide and cheeks flushed."
+              data-width="1150"
+              data-height="1600"
+            >
+              <button
+                class="art-card__btn"
+                type="button"
+                aria-label="View “Commander&#39;s Hands” by zzo (chorizzzzo) in the artwork viewer"
+              >
+                <span class="art-card__frame">
+                  <img
+                    class="art-card__img"
+                    src="assets/images/thumbs/commanders-hands.jpg"
+                    alt="The Commander pinches a blushing Flandre&#39;s cheek; she raises both hands, eyes wide and cheeks flushed."
+                    width="1150"
+                    height="1600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              </button>
+              <figcaption class="art-card__cap">
+                <span class="art-card__meta">
+                  <span class="art-card__index">15</span>
+                  <span class="art-card__cat">Fan Art</span>
+                </span>
+                <span class="art-card__title">Commander&#39;s Hands</span>
+                <span class="art-card__artist">Art by zzo (chorizzzzo)</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="art-card"
+              data-slug="sisters-in-repose"
+              data-category="fanart"
+              data-title="Sisters in Repose"
+              data-artist="shishiria"
+              data-caption="For once, the apostle&#39;s duty is only to be at ease beside a friend."
+              data-source-label="Pixiv"
+              data-source-url="https://www.pixiv.net/artworks/118204981"
+              data-post-url="https://safebooru.donmai.us/posts/9120113"
+              data-full="assets/images/full/sisters-in-repose.jpg"
+              data-thumb="assets/images/thumbs/sisters-in-repose.jpg"
+              data-alt="Flandre and Marco Polo sit close together on a bed in a playful, teasing moment; Marco Polo leans in with a wink."
+              data-width="1084"
+              data-height="1600"
+            >
+              <button
+                class="art-card__btn"
+                type="button"
+                aria-label="View “Sisters in Repose” by shishiria in the artwork viewer"
+              >
+                <span class="art-card__frame">
+                  <img
+                    class="art-card__img"
+                    src="assets/images/thumbs/sisters-in-repose.jpg"
+                    alt="Flandre and Marco Polo sit close together on a bed in a playful, teasing moment; Marco Polo leans in with a wink."
+                    width="1084"
+                    height="1600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              </button>
+              <figcaption class="art-card__cap">
+                <span class="art-card__meta">
+                  <span class="art-card__index">16</span>
+                  <span class="art-card__cat">Fan Art</span>
+                </span>
+                <span class="art-card__title">Sisters in Repose</span>
+                <span class="art-card__artist">Art by shishiria</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="art-card"
+              data-slug="beneath-cloudless-sky"
+              data-category="fanart"
+              data-title="Beneath a Cloudless Sky"
+              data-artist="uguhei"
+              data-caption="Three gentle spirits under one blue heaven, celebrating another year of the fleet."
+              data-source-label="X (Twitter)"
+              data-source-url="https://x.com/_Shirayaki/status/1697585158533325149"
+              data-post-url="https://safebooru.donmai.us/posts/6680840"
+              data-full="assets/images/full/beneath-cloudless-sky.jpg"
+              data-thumb="assets/images/thumbs/beneath-cloudless-sky.jpg"
+              data-alt="Flandre, Anchorage, and Unicorn gather under a bright blue sky, petals drifting around them; Unicorn holds a winged unicorn plush."
+              data-width="1600"
+              data-height="1143"
+            >
+              <button
+                class="art-card__btn"
+                type="button"
+                aria-label="View “Beneath a Cloudless Sky” by uguhei in the artwork viewer"
+              >
+                <span class="art-card__frame">
+                  <img
+                    class="art-card__img"
+                    src="assets/images/thumbs/beneath-cloudless-sky.jpg"
+                    alt="Flandre, Anchorage, and Unicorn gather under a bright blue sky, petals drifting around them; Unicorn holds a winged unicorn plush."
+                    width="1600"
+                    height="1143"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              </button>
+              <figcaption class="art-card__cap">
+                <span class="art-card__meta">
+                  <span class="art-card__index">17</span>
+                  <span class="art-card__cat">Fan Art</span>
+                </span>
+                <span class="art-card__title">Beneath a Cloudless Sky</span>
+                <span class="art-card__artist">Art by uguhei</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="art-card"
+              data-slug="golden-hour-spun"
+              data-category="fanart"
+              data-title="Golden Hour, Spun Anew"
+              data-artist="negiunko_sarada"
+              data-caption="The apostle takes the decks—sunglasses on, a little bird in attendance."
+              data-source-label="Pixiv"
+              data-source-url="https://www.pixiv.net/artworks/150007149"
+              data-post-url="https://safebooru.donmai.us/posts/12464881"
+              data-full="assets/images/full/golden-hour-spun.jpg"
+              data-thumb="assets/images/thumbs/golden-hour-spun.jpg"
+              data-alt="Flandre stands at a DJ turntable with sunglasses and one hand raised, a little chick beside her under party lights."
+              data-width="1600"
+              data-height="1600"
+            >
+              <button
+                class="art-card__btn"
+                type="button"
+                aria-label="View “Golden Hour, Spun Anew” by negiunko_sarada in the artwork viewer"
+              >
+                <span class="art-card__frame">
+                  <img
+                    class="art-card__img"
+                    src="assets/images/thumbs/golden-hour-spun.jpg"
+                    alt="Flandre stands at a DJ turntable with sunglasses and one hand raised, a little chick beside her under party lights."
+                    width="1600"
+                    height="1600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              </button>
+              <figcaption class="art-card__cap">
+                <span class="art-card__meta">
+                  <span class="art-card__index">18</span>
+                  <span class="art-card__cat">Fan Art</span>
+                </span>
+                <span class="art-card__title">Golden Hour, Spun Anew</span>
+                <span class="art-card__artist">Art by negiunko_sarada</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="art-card"
+              data-slug="commanders-table"
+              data-category="fanart"
+              data-title="The Commander&#39;s Table"
+              data-artist="winterfall (artenh)"
+              data-caption="A feast of sweets, a table of sisters, and an apostle who finds joy in the middle of it."
+              data-source-label="Pixiv"
+              data-source-url="https://www.pixiv.net/artworks/113802566"
+              data-post-url="https://safebooru.donmai.us/posts/8428154"
+              data-full="assets/images/full/commanders-table.jpg"
+              data-thumb="assets/images/thumbs/commanders-table.jpg"
+              data-alt="Flandre shares a table of ice cream and sweets with Dunkerque, Prinz Rupprecht, and the Commander; doughnuts and sparkles crowd the table."
+              data-width="1104"
+              data-height="1600"
+            >
+              <button
+                class="art-card__btn"
+                type="button"
+                aria-label="View “The Commander&#39;s Table” by winterfall (artenh) in the artwork viewer"
+              >
+                <span class="art-card__frame">
+                  <img
+                    class="art-card__img"
+                    src="assets/images/thumbs/commanders-table.jpg"
+                    alt="Flandre shares a table of ice cream and sweets with Dunkerque, Prinz Rupprecht, and the Commander; doughnuts and sparkles crowd the table."
+                    width="1104"
+                    height="1600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              </button>
+              <figcaption class="art-card__cap">
+                <span class="art-card__meta">
+                  <span class="art-card__index">19</span>
+                  <span class="art-card__cat">Fan Art</span>
+                </span>
+                <span class="art-card__title">The Commander&#39;s Table</span>
+                <span class="art-card__artist">Art by winterfall (artenh)</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="art-card"
+              data-slug="earnest-offering"
+              data-category="fanart"
+              data-title="An Earnest Offering"
+              data-artist="busaikusu (boosykes)"
+              data-caption="A shy offering, made in the hope that it will be accepted."
+              data-source-label="Pixiv"
+              data-source-url="https://www.pixiv.net/artworks/130744844"
+              data-post-url="https://safebooru.donmai.us/posts/9354895"
+              data-full="assets/images/full/earnest-offering.jpg"
+              data-thumb="assets/images/thumbs/earnest-offering.jpg"
+              data-alt="Flandre in her maid headdress lifts the hem of her apron with a shy blush, lips parted."
+              data-width="905"
+              data-height="1105"
+            >
+              <button
+                class="art-card__btn"
+                type="button"
+                aria-label="View “An Earnest Offering” by busaikusu (boosykes) in the artwork viewer"
+              >
+                <span class="art-card__frame">
+                  <img
+                    class="art-card__img"
+                    src="assets/images/thumbs/earnest-offering.jpg"
+                    alt="Flandre in her maid headdress lifts the hem of her apron with a shy blush, lips parted."
+                    width="905"
+                    height="1105"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              </button>
+              <figcaption class="art-card__cap">
+                <span class="art-card__meta">
+                  <span class="art-card__index">20</span>
+                  <span class="art-card__cat">Fan Art</span>
+                </span>
+                <span class="art-card__title">An Earnest Offering</span>
+                <span class="art-card__artist">Art by busaikusu (boosykes)</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <p class="gallery-credit" data-reveal>
+            Official art is © Azur Lane / Manjuu, Yongshi, Yostar, reproduced for non-commercial fan use. Fan works
+            remain © their artists and are linked to their original posts. Shown with credit and source links.
+            <a href="#credits">Full credits ↓</a>
+          </p>
+        </div>
+      </section>
+
+      <!-- ============================== VOW ============================== -->
+      <section class="section section--vow" id="vow" aria-labelledby="vow-title">
+        <img class="section-rose section-rose--vow" src="assets/ornaments/rose-window.svg" alt="" aria-hidden="true" />
+        <div class="container">
+          <header class="section-head" data-reveal>
+            <p class="kicker"><span class="kicker__num">III</span><span class="kicker__label">The Vow</span></p>
+            <h2 class="section-title" id="vow-title">Words She Carries <em>Like Relics</em></h2>
+            <p class="section-lede">
+              Four lines from the official record — a debut, an oath, a small penance, and a confession of who she is.
+              Where a line is translated, we say so; official English keeps the capitalised You and Your.
+            </p>
+          </header>
+
+          <div class="vow__grid">
+            <blockquote class="vow vow--featured" data-reveal>
+              <span class="vow__mark" aria-hidden="true">“</span>
+              <p>
+                Your will be done, Commander. I am battleship Flandre, Your ship, Your subordinate, Your servant. Bestow
+                upon me Your orders.
+              </p>
+              <footer>
+                <cite>Official debut message <span class="vow__source">Azur Lane (EN) · July 2023</span></cite>
+              </footer>
+            </blockquote>
+
+            <div class="vow__stack">
+              <blockquote class="vow" data-reveal>
+                <span class="vow__mark" aria-hidden="true">“</span>
+                <p>I do not wish to leave Your side, Commander. If possible, I want to be with You forever...</p>
+                <footer>
+                  <cite>Official oath line <span class="vow__source">excerpt · Azur Lane (EN)</span></cite>
+                </footer>
+              </blockquote>
+              <blockquote class="vow" data-reveal>
+                <span class="vow__mark" aria-hidden="true">“</span>
+                <p>Do you still like me... even though I can't perform my sacred mission...?</p>
+                <footer>
+                  <cite>Official skin release message <span class="vow__source">Azur Lane (EN) · December 2023</span></cite>
+                </footer>
+              </blockquote>
+              <blockquote class="vow" data-reveal>
+                <span class="vow__mark" aria-hidden="true">“</span>
+                <p>
+                  An Alsace-class battleship? You say... that is Flandre's origin? I do not understand... The ship, the
+                  power—both are Flandre's responsibility. You are my only Commander; whatever you believe Flandre to
+                  be, that is what Flandre is.
+                </p>
+                <p class="vow__original" lang="zh-Hans">
+                  阿尔萨斯级战列舰？你说……那是弗兰德尔的身世？我不明白……舰船也好，力量也好，都是弗兰德尔的责任。您是我唯一的指挥官，您认为我是什么，弗兰德尔便是什么。
+                </p>
+                <footer>
+                  <cite>Character profile <span class="vow__source">translated from Chinese</span></cite>
+                </footer>
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== SANCTUARY ============================== -->
+      <section class="section section--sanctuary" id="sanctuary" aria-labelledby="sanctuary-title">
+        <img class="section-rose section-rose--sanctuary" src="assets/ornaments/rose-window.svg" alt="" aria-hidden="true" />
+        <div class="container">
+          <header class="section-head section-head--center" data-reveal>
+            <p class="kicker"><span class="kicker__num">IV</span><span class="kicker__label">The Sanctuary</span></p>
+            <h2 class="section-title" id="sanctuary-title">Keep the <em>Vigil</em></h2>
+            <p class="section-lede" id="sanctuary-lede">
+              Twelve candles stand before the altar. Light one for Flandre — for a safe voyage, a small hope, or simply
+              because she would call it a sacred duty. Your candles stay on this device; no account, no offering plate,
+              just a small light.
+            </p>
+          </header>
+
+          <div class="altar" id="altar" data-reveal>
+            <img class="altar__fleur altar__fleur--left" src="assets/ornaments/fleur.svg" alt="" aria-hidden="true" />
+            <img class="altar__fleur altar__fleur--right" src="assets/ornaments/fleur.svg" alt="" aria-hidden="true" />
+            <img class="altar__divider" src="assets/ornaments/divider-flourish.svg" alt="" aria-hidden="true" />
+            <img class="altar__static-candle" src="assets/ornaments/candle.svg" alt="" width="80" height="160" aria-hidden="true" />
+            <div class="altar__candles" id="candle-grid" role="group" aria-label="Twelve candles for Flandre" aria-describedby="sanctuary-lede"></div>
+
+            <p class="altar__tally" aria-hidden="true">
+              <span class="altar__count" id="candle-count">0</span><span class="altar__of"> / 12</span>
+            </p>
+            <p class="altar__status" id="altar-status" role="status" aria-live="polite">
+              The altar is dark. Light the first candle.
+            </p>
+            <p class="altar__restored" id="altar-restored" hidden></p>
+            <p class="altar__storage" id="altar-storage" hidden>
+              The altar cannot remember your candles on this device, but your light still counts.
+            </p>
+            <p class="altar__reduced" id="altar-reduced" hidden>
+              Reduced motion is on: the flames hold still, and the light remains.
+            </p>
+
+            <div class="altar__actions">
+              <button class="button button--gold" id="light-next" type="button">
+                <span>Light the first candle</span>
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m0 0 3.4-3.4M10 12 6.6 8.6M4 16.5h12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </button>
+              <button class="button button--ghost button--small" id="reset-altar" type="button"><span>Blow out all</span></button>
+            </div>
+            <p class="altar__blessing">
+              <img src="assets/ornaments/fleur.svg" alt="" width="14" height="21" aria-hidden="true" />
+              <span>May her wings stay bright, her heart stay gentle, and her Commander always leave a light on.</span>
+              <img src="assets/ornaments/fleur.svg" alt="" width="14" height="21" aria-hidden="true" />
+            </p>
+            <noscript><p class="altar__noscript">Lighting the candles requires JavaScript; the words and the light are still here.</p></noscript>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== CHRONICLE ============================== -->
+      <section class="section section--chronicle" id="chronicle" aria-labelledby="chronicle-title">
+        <div class="container">
+          <header class="section-head" data-reveal>
+            <p class="kicker"><span class="kicker__num">V</span><span class="kicker__label">The Chronicle</span></p>
+            <h2 class="section-title" id="chronicle-title">A Short <em>Hagiography</em></h2>
+            <p class="section-lede">
+              The dates the fleet remembers, and the sources from which this shrine was built.
+            </p>
+          </header>
+
+          <div class="chronicle__grid">
+            <ol class="timeline" data-reveal>
+              <li class="timeline__item">
+                <time class="timeline__date" datetime="2023-07-08"><span class="timeline__day">08</span><span class="timeline__month">Jul</span><span class="timeline__year">2023</span></time>
+                <div class="timeline__body">
+                  <h3>The Apostle Is Announced</h3>
+                  <p>
+                    The official ship introduction unveils the Vichya Dominion's young apostle, her winged rigging, and
+                    a devotion that treats even play as sacred duty.
+                  </p>
+                </div>
+              </li>
+              <li class="timeline__item">
+                <time class="timeline__date" datetime="2023-07-13"><span class="timeline__day">13</span><span class="timeline__month">Jul</span><span class="timeline__year">2023</span></time>
+                <div class="timeline__body">
+                  <h3>MNF Flandre Joins the Dock</h3>
+                  <p>
+                    The sixth Priority Ship program opens. Flandre arrives as an Alsace-class battleship — the
+                    Commander's ship, subordinate, and servant.
+                  </p>
+                </div>
+              </li>
+              <li class="timeline__item">
+                <time class="timeline__date" datetime="2023-12-22"><span class="timeline__day">22</span><span class="timeline__month">Dec</span><span class="timeline__year">2023</span></time>
+                <div class="timeline__body">
+                  <h3>“If Love is a Sin, Thou Art Forgiven”</h3>
+                  <p>
+                    A new maid attire is announced — and released with the 28 December update — along with a softer
+                    confession: “Do you still like me... even though I can't perform my sacred mission...?”
+                  </p>
+                </div>
+              </li>
+              <li class="timeline__item">
+                <time class="timeline__date" datetime="2026"><span class="timeline__day">Anno</span><span class="timeline__month">2026</span></time>
+                <div class="timeline__body">
+                  <h3>This Shrine Is Raised</h3>
+                  <p>
+                    Twenty relics, eleven fan artists, one apostle, and twelve candles — a fan-made sanctuary of art,
+                    words, and light.
+                  </p>
+                </div>
+              </li>
+            </ol>
+
+            <aside class="sources" data-reveal aria-labelledby="sources-title">
+              <h3 class="sources__title" id="sources-title">Sources &amp; Further Reading</h3>
+              <ul class="sources__list">
+                <li>
+                  <a href="https://azurlane.yo-star.com/" target="_blank" rel="noopener noreferrer">
+                    <span class="sources__label">Azur Lane — Official Site</span>
+                    <span class="sources__desc">The fleet's home port.</span>
+                    <span class="sources__arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://wiki.biligame.com/blhx/%E5%BC%97%E5%85%B0%E5%BE%B7%E5%B0%94" target="_blank" rel="noopener noreferrer">
+                    <span class="sources__label">Azur Lane Wiki (Bilibili)</span>
+                    <span class="sources__desc">Official art, profile, skills, and quotes.</span>
+                    <span class="sources__arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://mzh.moegirl.org.cn/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF:%E5%BC%97%E5%85%B0%E5%BE%B7%E5%B0%94" target="_blank" rel="noopener noreferrer">
+                    <span class="sources__label">Moegirlpedia</span>
+                    <span class="sources__desc">Character notes and voice lines.</span>
+                    <span class="sources__arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://x.com/azurlane_staff/status/1677572765627609088" target="_blank" rel="noopener noreferrer">
+                    <span class="sources__label">Azur Lane Official (X)</span>
+                    <span class="sources__desc">Ship introduction, 8 July 2023.</span>
+                    <span class="sources__arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://x.com/AzurLane_EN/status/1738544995106488454" target="_blank" rel="noopener noreferrer">
+                    <span class="sources__label">Azur Lane Official (EN)</span>
+                    <span class="sources__desc">Skin release message, December 2023.</span>
+                    <span class="sources__arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://safebooru.donmai.us/wiki_pages/flandre_(azur_lane)" target="_blank" rel="noopener noreferrer">
+                    <span class="sources__label">Safebooru Character Wiki</span>
+                    <span class="sources__desc">Appearance notes and fan-art index.</span>
+                    <span class="sources__arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://azurlane.koumakan.jp/wiki/Memories/The_Fool%27s_Scales" target="_blank" rel="noopener noreferrer">
+                    <span class="sources__label">The Fool's Scales</span>
+                    <span class="sources__desc">The 2023 story in which the Tribunal's plan ship first appears.</span>
+                    <span class="sources__arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+              </ul>
+              <p class="sources__note">
+                Quotes are reproduced for commentary and fan appreciation. Translations from Japanese and Chinese are
+                marked and are our own unless noted.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="credits">
+      <img class="site-footer__rose" src="assets/ornaments/rose-window.svg" alt="" aria-hidden="true" />
+      <div class="container">
+        <div class="footer__top">
+          <div class="footer__brand">
+            <img class="footer__crest" src="assets/ornaments/crest.svg" alt="" width="64" height="74" />
+            <p class="footer__script">Praise the Apostle.</p>
+            <p class="footer__tagline">And may her light never go out.</p>
+          </div>
+          <nav class="footer__nav" aria-label="Footer">
+            <a href="#apostle">The Apostle</a>
+            <a href="#relics">The Relics</a>
+            <a href="#vow">The Vow</a>
+            <a href="#sanctuary">The Sanctuary</a>
+            <a href="#chronicle">The Chronicle</a>
+            <a href="#top">Return to the Summit</a>
+          </nav>
+        </div>
+
+        <details class="credits" id="artwork-credits">
+          <summary>
+            <span class="credits__summary-title">Artwork Credits</span>
+            <span class="credits__summary-meta">20 works · official art &amp; fan artists</span>
+            <span class="credits__plus" aria-hidden="true"></span>
+          </summary>
+          <ul class="credits__list">
+            <li class="credits__item">
+              <span class="credits__work"><span class="credits__work-title">MNF Flandre — Default</span> <span class="credits__work-by">by NAMYO</span></span>
+              <a href="https://wiki.biligame.com/blhx/%E5%BC%97%E5%85%B0%E5%BE%B7%E5%B0%94" target="_blank" rel="noopener noreferrer">Azur Lane / Bilibili Wiki <span aria-hidden="true">↗</span></a>
+            </li>
+            <li class="credits__item">
+              <span class="credits__work"><span class="credits__work-title">The Apostle&#39;s Rigging</span> <span class="credits__work-by">by NAMYO</span></span>
+              <a href="https://x.com/azurlane_staff/status/1677572765627609088" target="_blank" rel="noopener noreferrer">Azur Lane Official (X) <span aria-hidden="true">↗</span></a>
+            </li>
+            <li class="credits__item">
+              <span class="credits__work"><span class="credits__work-title">Debut Portrait</span> <span class="credits__work-by">by NAMYO</span></span>
+              <a href="https://x.com/azurlane_staff/status/1677572765627609088" target="_blank" rel="noopener noreferrer">Azur Lane Official (X) <span aria-hidden="true">↗</span></a>
+            </li>
+            <li class="credits__item">
+              <span class="credits__work"><span class="credits__work-title">Maiden Voyage</span> <span class="credits__work-by">by NAMYO</span></span>
+              <a href="https://x.com/AzurLane_EN/status/1677573231547412481" target="_blank" rel="noopener noreferrer">Azur Lane Official (X) <span aria-hidden="true">↗</span></a>
+            </li>
+            <li class="credits__item">
+              <span class="credits__work"><span class="credits__work-title">Expressions of Devotion</span> <span class="credits__work-by">by NAMYO</span></span>
+              <a href="https://x.com/azurlane_staff/status/1677572765627609088" target="_blank" rel="noopener noreferrer">Azur Lane Official (X) <span aria-hidden="true">↗</span></a>
+            </li>
+            <li class="credits__item">
+              <span class="credits__work"><span class="credits__work-title">Design of the Apostle</span> <span class="credits__work-by">by NAMYO</span></span>
+              <a href="https://x.com/NAMYOooo/status/1679348679151607808" target="_blank" rel="noopener noreferrer">NAMYO (X) <span aria-hidden="true">↗</span></a>
+            </li>
+            <li class="credits__item">
+              <span class="credits__work"><span class="credits__work-title">If Love is a Sin, Thou Art Forgiven</span> <span class="credits__work-by">by NAMYO</span></span>
+              <a href="https://wiki.biligame.com/blhx/%E5%BC%97%E5%85%B0%E5%BE%B7%E5%B0%94" target="_blank" rel="noopener noreferrer">Azur Lane / Bilibili Wiki <span aria-hidden="true">↗</span></a>
+            </li>
+            <li class="credits__item">
+              <span class="credits__work"><span class="credits__work-title">The Forgiven</span> <span class="credits__work-by">by NAMYO</span></span>
+              <a href="https://x.com/AzurLane_EN/status/1738544995106488454" target="_blank" rel="noopener noreferrer">Azur Lane Official (X) <span aria-hidden="true">↗</span></a>
+            </li>
+            <li class="credits__item">
+              <span class="credits__work"><span class="credits__work-title">A Small Penance</span> <span class="credits__work-by">by NAMYO</span></span>
+              <a href="https://x.com/AzurLane_EN/status/1738544995106488454" target="_blank" rel="noopener noreferrer">Azur Lane Official (X) <span aria-hidden="true">↗</span></a>
+            </li>
+            <li class="credits__item">
+              <span class="credits__work"><span class="credits__work-title">The Apostle at Rest</span> <span class="credits__work-by">by yu_hydra</span></span>
+              <a href="https://www.pixiv.net/artworks/146873472" target="_blank" rel="noopener noreferrer">Pixiv <span aria-hidden="true">↗</span></a>
+            </li>
+            <li class="credits__item">
+              <span class="credits__work"><span class="credits__work-title">A Prayer Before the Dust Settles</span> <span class="credits__work-by">by nayqws</span></span>
+              <a href="https://www.pixiv.net/artworks/115243409" target="_blank" rel="noopener noreferrer">Pixiv <span aria-hidden="true">↗</span></a>
+            </li>
+            <li class="credits__item">
+              <span class="credits__work"><span class="credits__work-title">Not Yet Worthy</span> <span class="credits__work-by">by tsuri_pi</span></span>
+              <a href="https://www.pixiv.net/artworks/115110936" target="_blank" rel="noopener noreferrer">Pixiv <span aria-hidden="true">↗</span></a>
+            </li>
+            <li class="credits__item">
+              <span class="credits__work"><span class="credits__work-title">Spilled Light</span> <span class="credits__work-by">by lump_saury</span></span>
+              <a href="https://www.pixiv.net/artworks/114506779" target="_blank" rel="noopener noreferrer">Pixiv <span aria-hidden="true">↗</span></a>
+            </li>
+            <li class="credits__item">
+              <span class="credits__work"><span class="credits__work-title">The Bucket of Small Sorrows</span> <span class="credits__work-by">by tokeitaku</span></span>
+              <a href="https://www.pixiv.net/artworks/123236618" target="_blank" rel="noopener noreferrer">Pixiv <span aria-hidden="true">↗</span></a>
+            </li>
+            <li class="credits__item">
+              <span class="credits__work"><span class="credits__work-title">Commander&#39;s Hands</span> <span class="credits__work-by">by zzo (chorizzzzo)</span></span>
+              <a href="https://x.com/chorizzzzo/status/1701387545773556067" target="_blank" rel="noopener noreferrer">X (Twitter) <span aria-hidden="true">↗</span></a>
+            </li>
+            <li class="credits__item">
+              <span class="credits__work"><span class="credits__work-title">Sisters in Repose</span> <span class="credits__work-by">by shishiria</span></span>
+              <a href="https://www.pixiv.net/artworks/118204981" target="_blank" rel="noopener noreferrer">Pixiv <span aria-hidden="true">↗</span></a>
+            </li>
+            <li class="credits__item">
+              <span class="credits__work"><span class="credits__work-title">Beneath a Cloudless Sky</span> <span class="credits__work-by">by uguhei</span></span>
+              <a href="https://x.com/_Shirayaki/status/1697585158533325149" target="_blank" rel="noopener noreferrer">X (Twitter) <span aria-hidden="true">↗</span></a>
+            </li>
+            <li class="credits__item">
+              <span class="credits__work"><span class="credits__work-title">Golden Hour, Spun Anew</span> <span class="credits__work-by">by negiunko_sarada</span></span>
+              <a href="https://www.pixiv.net/artworks/150007149" target="_blank" rel="noopener noreferrer">Pixiv <span aria-hidden="true">↗</span></a>
+            </li>
+            <li class="credits__item">
+              <span class="credits__work"><span class="credits__work-title">The Commander&#39;s Table</span> <span class="credits__work-by">by winterfall (artenh)</span></span>
+              <a href="https://www.pixiv.net/artworks/113802566" target="_blank" rel="noopener noreferrer">Pixiv <span aria-hidden="true">↗</span></a>
+            </li>
+            <li class="credits__item">
+              <span class="credits__work"><span class="credits__work-title">An Earnest Offering</span> <span class="credits__work-by">by busaikusu (boosykes)</span></span>
+              <a href="https://www.pixiv.net/artworks/130744844" target="_blank" rel="noopener noreferrer">Pixiv <span aria-hidden="true">↗</span></a>
+            </li>
+          </ul>
+        </details>
+
+        <div class="footer__legal">
+          <p>
+            <em>Sanctuaire de l'Apôtre</em> is an unofficial, non-commercial fan shrine. It is not affiliated with,
+            sponsored by, or endorsed by Azur Lane, Manjuu, Yongshi, Yostar, or Wargaming. Azur Lane and its characters
+            are © Manjuu, Yongshi, and Yostar; MNF Flandre's design is by NAMYO. World of Warships and Wargaming.net
+            are trademarks of Wargaming. Fan artworks belong to their respective artists and are shown with credit for
+            fan appreciation.
+          </p>
+          <p>
+            Character quotations are reproduced for commentary; translations are marked and are our own. Official
+            illustrations © Manjuu / Yongshi / Yostar. Artists: if you would like a credit adjusted or a work removed,
+            the source link is listed with each piece. With thanks to every archivist, translator, and artist who keeps
+            Flandre's light on.
+          </p>
+        </div>
+
+        <p class="footer__colophon">
+          Set in Cinzel Decorative, Cinzel, Cormorant Garamond, Manrope, and Pinyon Script under the SIL Open Font
+          License. Original ornaments drawn for this shrine. The Hymn is synthesized in your browser — no audio files
+          are loaded.
+        </p>
+
+        <div class="footer__bottom">
+          <span class="footer__made">Built with devotion · <span lang="la">Anno 2026</span></span>
+          <span class="footer__sig">
+            <img src="assets/ornaments/fleur.svg" alt="" width="12" height="18" aria-hidden="true" />
+            <span lang="la">Ora pro nobis</span>
+            <img src="assets/ornaments/fleur.svg" alt="" width="12" height="18" aria-hidden="true" />
+          </span>
+          <a class="footer__top-link" href="#top">Back to the summit ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <button class="to-top" id="to-top" type="button" aria-label="Back to top" hidden>
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 16V5m0 0L5.5 9.5M10 5l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+    </button>
+
+    <!-- ============================== LIGHTBOX ============================== -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+      <div class="lightbox__backdrop" data-lightbox-close></div>
+      <div class="lightbox__stage">
+        <button class="lightbox__close" id="lightbox-close" type="button" aria-label="Close artwork viewer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></svg>
+        </button>
+        <button class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" type="button" aria-label="Previous artwork">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+        </button>
+        <button class="lightbox__nav lightbox__nav--next" id="lightbox-next" type="button" aria-label="Next artwork">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+        </button>
+
+        <figure class="lightbox__figure">
+          <div class="lightbox__frame" id="lightbox-frame">
+            <div class="lightbox__loader" id="lightbox-loader" aria-hidden="true"><span></span></div>
+            <img
+              class="lightbox__img"
+              id="lightbox-img"
+              src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+              alt=""
+              decoding="async"
+            />
+            <p class="lightbox__error" id="lightbox-error" hidden>This artwork could not be loaded. <a id="lightbox-error-link" href="#" target="_blank" rel="noopener noreferrer">View it at the source ↗</a></p>
+          </div>
+          <figcaption class="lightbox__caption">
+            <div class="lightbox__meta">
+              <span class="lightbox__count" id="lightbox-count"></span>
+              <span class="lightbox__category" id="lightbox-category"></span>
+            </div>
+            <h2 class="lightbox__title" id="lightbox-title"></h2>
+            <p class="lightbox__desc" id="lightbox-caption"></p>
+            <div class="lightbox__byline">
+              <span class="lightbox__artist" id="lightbox-artist"></span>
+              <span class="lightbox__links">
+                <a class="lightbox__link" id="lightbox-source" href="#" target="_blank" rel="noopener noreferrer">View original <span aria-hidden="true">↗</span></a>
+                <a class="lightbox__link lightbox__link--post" id="lightbox-post" href="#" target="_blank" rel="noopener noreferrer" hidden>Safebooru post <span aria-hidden="true">↗</span></a>
+              </span>
+            </div>
+          </figcaption>
+        </figure>
+
+        <div class="lightbox__strip" id="lightbox-strip" role="group" aria-label="Artworks in this view"></div>
+        <p class="sr-only" id="lightbox-announcer" role="status" aria-live="polite"></p>
+        <p class="lightbox__hint"><span aria-hidden="true">← →</span> to navigate <span class="lightbox__hint-dot" aria-hidden="true">·</span> <span aria-hidden="true">Esc</span> to close</p>
+      </div>
+    </div>
+  </body>
+</html>

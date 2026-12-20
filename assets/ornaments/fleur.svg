@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 192" width="128" height="192" role="img" aria-labelledby="fl-title fl-desc">
+  <title id="fl-title">Fleur-de-lis ornament</title>
+  <desc id="fl-desc">A symmetrical antique-gold fleur-de-lis with a lozenge jewel, fine ivory filigree, three tiny celestial sparkles and two lower pearls. Original artwork for the Flandre fan shrine.</desc>
+  <defs>
+    <linearGradient id="fl-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0e1b6"/>
+      <stop offset="0.34" stop-color="#d7b971"/>
+      <stop offset="0.68" stop-color="#c9a45c"/>
+      <stop offset="1" stop-color="#8a6a2f"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <g fill="url(#fl-gold)" stroke="#8a6a2f" stroke-width="1.35" stroke-linejoin="round">
+      <path d="M58 104 C42 105 24 99 14 86 C4 72 5 53 15 41 C22 32 32 28 41 30 C33 35 26 42 23 51 C18 64 20 77 29 87 C36 94 46 98 57 100 Z"/>
+      <path d="M70 104 C86 105 104 99 114 86 C124 72 123 53 113 41 C106 32 96 28 87 30 C95 35 102 42 105 51 C110 64 108 77 99 87 C92 94 82 98 71 100 Z"/>
+      <path d="M64 16 C58 33 44 49 43 70 C42 88 51 100 64 108 C77 100 86 88 85 70 C84 49 70 33 64 16 Z"/>
+      <path d="M58 119 C58 137 60 158 64 178 C68 158 70 137 70 119 Z"/>
+      <path d="M55 121 C47 127 40 136 39 145 C38 151 43 154 47 152 C46 147 48 141 53 135 C56 131 59 127 61 123 Z"/>
+      <path d="M73 121 C81 127 88 136 89 145 C90 151 85 154 81 152 C82 147 80 141 75 135 C72 131 69 127 67 123 Z"/>
+    </g>
+    <g fill="none" stroke="#e9d8a6" stroke-width="1.1" stroke-linecap="round" opacity="0.82">
+      <path d="M64 36 C58 51 51 63 51 74 C51 86 57 94 64 100 C71 94 77 86 77 74 C77 63 70 51 64 36"/>
+      <path d="M38 38 C29 45 21 55 18 66 C16 77 20 86 29 91"/>
+      <path d="M90 38 C99 45 107 55 110 66 C112 77 108 86 99 91"/>
+      <path d="M64 128 C64 141 64 155 64 168"/>
+      <path d="M47 134 C44 139 43 145 44 149"/>
+      <path d="M81 134 C84 139 85 145 84 149"/>
+    </g>
+    <g fill="url(#fl-gold)" stroke="#8a6a2f" stroke-width="1.35" stroke-linejoin="round">
+      <path d="M28 104 C46 109 82 109 100 104 C103 113 94 119 64 119 C34 119 25 113 28 104 Z"/>
+    </g>
+    <g fill="none" stroke="#e9d8a6" stroke-width="0.9" stroke-linecap="round" opacity="0.75">
+      <path d="M36 108 C48 111 58 112 64 112 C70 112 80 111 92 108"/>
+    </g>
+    <g fill="#8a6a2f" stroke="#e9d8a6" stroke-width="1.1" stroke-linejoin="round">
+      <path d="M64 100 L72 111 L64 123 L56 111 Z"/>
+    </g>
+    <g fill="none" stroke="#e9d8a6" stroke-width="0.99" opacity="0.9">
+      <circle cx="64" cy="111" r="2.2"/>
+      <circle cx="41" cy="112.5" r="1.4" fill="#e9d8a6"/>
+      <circle cx="87" cy="112.5" r="1.4" fill="#e9d8a6"/>
+    </g>
+    <g fill="#e9d8a6" opacity="0.85">
+      <path d="M64 2 C64 5.9 65.92 8 69.5 8 C65.92 8 64 10.1 64 14 C64 10.1 62.08 8 58.5 8 C62.08 8 64 5.9 64 2 Z"/>
+      <path d="M19 23 C19 26.25 20.57 28 23.5 28 C20.57 28 19 29.75 19 33 C19 29.75 17.43 28 14.5 28 C17.43 28 19 26.25 19 23 Z" opacity="0.7"/>
+      <path d="M109 23 C109 26.25 110.58 28 113.5 28 C110.58 28 109 29.75 109 33 C109 29.75 107.42 28 104.5 28 C107.42 28 109 26.25 109 23 Z" opacity="0.7"/>
+      <circle cx="22" cy="162" r="1.7" opacity="0.55"/>
+      <circle cx="106" cy="162" r="1.7" opacity="0.55"/>
+    </g>
+  </g>
+</svg>

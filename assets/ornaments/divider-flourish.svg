@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 80" width="1200" height="80" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="dv-title dv-desc">
+  <title id="dv-title">Fleur and cross divider flourish</title>
+  <desc id="dv-desc">A wide, symmetrical antique-gold divider: a cross in an open lozenge flanked by two small fleurs-de-lis and mirrored acanthus scrolls that taper into fine lines and star points. Centred on 1200 x 80 for full-bleed or centred page layout.</desc>
+  <defs>
+    <linearGradient id="dv-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2e6c2"/>
+      <stop offset="0.35" stop-color="#dcbe7c"/>
+      <stop offset="0.68" stop-color="#c9a45c"/>
+      <stop offset="1" stop-color="#96753a"/>
+    </linearGradient>
+    <linearGradient id="dv-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e9d8a6"/>
+      <stop offset="0.45" stop-color="#c9a45c"/>
+      <stop offset="1" stop-color="#8a6a2f"/>
+    </linearGradient>
+    <linearGradient id="dv-fleur-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7ecc9"/>
+      <stop offset="0.36" stop-color="#e0c27e"/>
+      <stop offset="0.7" stop-color="#c9a45c"/>
+      <stop offset="1" stop-color="#9b7939"/>
+    </linearGradient>
+
+    <g id="dv-scroll-upper">
+      <path d="M670 40 C680 26 699 15 723 12 C748 9 771 18 778 32 C783 43 775 53 766 50 C757 46 757 36 766 33 C773 31 780 36 777 42" fill="none" stroke="url(#dv-gold)" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M682 37 C691 27 707 20 725 19 C744 18 761 25 768 36" fill="none" stroke="#e9d8a6" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+      <path d="M686 27 C694 14 711 8 728 10 C717 14 705 21 697 31 C694 34 688 32 686 27 Z" fill="url(#dv-gold)" fill-opacity="0.55" stroke="#8a6a2f" stroke-width="0.6"/>
+      <path d="M812 40 C822 29 838 22 856 23 C872 24 884 32 884 41 C884 49 875 53 868 49 C862 46 862 38 869 36 C874 35 879 39 877 44" fill="none" stroke="url(#dv-gold)" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M820 37 C829 30 842 26 855 27 C867 28 876 33 879 39" fill="none" stroke="#e9d8a6" stroke-width="0.8" stroke-linecap="round" opacity="0.55"/>
+    </g>
+
+    <g id="dv-arm">
+      <path d="M630 40 L1166 40" fill="none" stroke="#c9a45c" stroke-width="0.9" opacity="0.45"/>
+      <path d="M632 38.4 C690 37.6 750 37.6 806 38.4 C850 39 890 39.4 930 39.6 C990 39.8 1050 39.8 1100 39.9 C1125 39.9 1148 40 1166 40 C1148 40 1125 40.1 1100 40.1 C1050 40.2 990 40.2 930 40.4 C890 40.6 850 41 806 41.6 C750 42.4 690 42.4 632 41.6 Z" fill="url(#dv-fade)"/>
+      <use href="#dv-scroll-upper"/>
+      <use href="#dv-scroll-upper" transform="translate(0 80) scale(1 -1)"/>
+      <path d="M798 32.5 L806 40 L798 47.5 L790 40 Z" fill="#e9d8a6" fill-opacity="0.85" stroke="#8a6a2f" stroke-width="0.6"/>
+      <circle cx="798" cy="40" r="1.8" fill="#0b0c0f" opacity="0.6"/>
+      <path d="M910 31.6 C910 37.06 912.24 40 916.4 40 C912.24 40 910 42.94 910 48.4 C910 42.94 907.76 40 903.6 40 C907.76 40 910 37.06 910 31.6 Z" fill="#e9d8a6" fill-opacity="0.9" stroke="#8a6a2f" stroke-width="0.55"/>
+      <path d="M968 32.8 L972.2 40 L968 47.2 L963.8 40 Z" fill="#e9d8a6" fill-opacity="0.85"/>
+      <path d="M1036 33.8 L1039.6 40 L1036 46.2 L1032.4 40 Z" fill="#e9d8a6" fill-opacity="0.85"/>
+      <path d="M1100 35.2 L1102.8 40 L1100 44.8 L1097.2 40 Z" fill="#e9d8a6" fill-opacity="0.8"/>
+      <circle cx="944" cy="32" r="1.2" fill="#e9d8a6" opacity="0.55"/>
+      <circle cx="944" cy="48" r="1.2" fill="#e9d8a6" opacity="0.55"/>
+      <circle cx="1004" cy="31" r="1.1" fill="#e9d8a6" opacity="0.5"/>
+      <circle cx="1004" cy="49" r="1.1" fill="#e9d8a6" opacity="0.5"/>
+      <circle cx="1070" cy="32.4" r="1.0" fill="#e9d8a6" opacity="0.45"/>
+      <circle cx="1070" cy="47.6" r="1.0" fill="#e9d8a6" opacity="0.45"/>
+      <path d="M1166 31 C1166 36.85 1168.45 40 1173 40 C1168.45 40 1166 43.15 1166 49 C1166 43.15 1163.55 40 1159 40 C1163.55 40 1166 36.85 1166 31 Z" fill="#e9d8a6" fill-opacity="0.92" stroke="#8a6a2f" stroke-width="0.55"/>
+      <circle cx="1166" cy="40" r="1.7" fill="#8a6a2f"/>
+    </g>
+  </defs>
+
+  <use href="#dv-arm"/>
+  <use href="#dv-arm" transform="translate(1200 0) scale(-1 1)"/>
+
+  <!-- central lozenge, halo arcs, cross and fleurs -->
+  <g fill="none" stroke="#e9d8a6" stroke-width="1.2" stroke-linecap="round" opacity="0.75">
+    <path d="M568 16 C555 26 555 54 568 64"/>
+    <path d="M632 16 C645 26 645 54 632 64"/>
+  </g>
+  <g transform="translate(543 40) scale(0.2) translate(-64 -96)">
+
+    <g fill="url(#dv-fleur-gold)" stroke="#8a6a2f" stroke-width="2.3" stroke-linejoin="round">
+      <path d="M58 104 C42 105 24 99 14 86 C4 72 5 53 15 41 C22 32 32 28 41 30 C33 35 26 42 23 51 C18 64 20 77 29 87 C36 94 46 98 57 100 Z"/>
+      <path d="M70 104 C86 105 104 99 114 86 C124 72 123 53 113 41 C106 32 96 28 87 30 C95 35 102 42 105 51 C110 64 108 77 99 87 C92 94 82 98 71 100 Z"/>
+      <path d="M64 16 C58 33 44 49 43 70 C42 88 51 100 64 108 C77 100 86 88 85 70 C84 49 70 33 64 16 Z"/>
+      <path d="M58 119 C58 137 60 158 64 178 C68 158 70 137 70 119 Z"/>
+      <path d="M55 121 C47 127 40 136 39 145 C38 151 43 154 47 152 C46 147 48 141 53 135 C56 131 59 127 61 123 Z"/>
+      <path d="M73 121 C81 127 88 136 89 145 C90 151 85 154 81 152 C82 147 80 141 75 135 C72 131 69 127 67 123 Z"/>
+    </g>
+    <g fill="none" stroke="#e9d8a6" stroke-width="1.7" stroke-linecap="round" opacity="0.82">
+      <path d="M64 36 C58 51 51 63 51 74 C51 86 57 94 64 100 C71 94 77 86 77 74 C77 63 70 51 64 36"/>
+      <path d="M38 38 C29 45 21 55 18 66 C16 77 20 86 29 91"/>
+      <path d="M90 38 C99 45 107 55 110 66 C112 77 108 86 99 91"/>
+      <path d="M64 128 C64 141 64 155 64 168"/>
+      <path d="M47 134 C44 139 43 145 44 149"/>
+      <path d="M81 134 C84 139 85 145 84 149"/>
+    </g>
+    <g fill="url(#dv-fleur-gold)" stroke="#8a6a2f" stroke-width="2.3" stroke-linejoin="round">
+      <path d="M28 104 C46 109 82 109 100 104 C103 113 94 119 64 119 C34 119 25 113 28 104 Z"/>
+    </g>
+    <g fill="none" stroke="#e9d8a6" stroke-width="1.39" stroke-linecap="round" opacity="0.75">
+      <path d="M36 108 C48 111 58 112 64 112 C70 112 80 111 92 108"/>
+    </g>
+    <g fill="#8a6a2f" stroke="#e9d8a6" stroke-width="1.7" stroke-linejoin="round">
+      <path d="M64 100 L72 111 L64 123 L56 111 Z"/>
+    </g>
+    <g fill="none" stroke="#e9d8a6" stroke-width="1.53" opacity="0.9">
+      <circle cx="64" cy="111" r="2.2"/>
+      <circle cx="41" cy="112.5" r="1.4" fill="#e9d8a6"/>
+      <circle cx="87" cy="112.5" r="1.4" fill="#e9d8a6"/>
+    </g>
+  </g>
+  <g transform="translate(657 40) scale(0.2) translate(-64 -96)">
+
+    <g fill="url(#dv-fleur-gold)" stroke="#8a6a2f" stroke-width="2.3" stroke-linejoin="round">
+      <path d="M58 104 C42 105 24 99 14 86 C4 72 5 53 15 41 C22 32 32 28 41 30 C33 35 26 42 23 51 C18 64 20 77 29 87 C36 94 46 98 57 100 Z"/>
+      <path d="M70 104 C86 105 104 99 114 86 C124 72 123 53 113 41 C106 32 96 28 87 30 C95 35 102 42 105 51 C110 64 108 77 99 87 C92 94 82 98 71 100 Z"/>
+      <path d="M64 16 C58 33 44 49 43 70 C42 88 51 100 64 108 C77 100 86 88 85 70 C84 49 70 33 64 16 Z"/>
+      <path d="M58 119 C58 137 60 158 64 178 C68 158 70 137 70 119 Z"/>
+      <path d="M55 121 C47 127 40 136 39 145 C38 151 43 154 47 152 C46 147 48 141 53 135 C56 131 59 127 61 123 Z"/>
+      <path d="M73 121 C81 127 88 136 89 145 C90 151 85 154 81 152 C82 147 80 141 75 135 C72 131 69 127 67 123 Z"/>
+    </g>
+    <g fill="none" stroke="#e9d8a6" stroke-width="1.7" stroke-linecap="round" opacity="0.82">
+      <path d="M64 36 C58 51 51 63 51 74 C51 86 57 94 64 100 C71 94 77 86 77 74 C77 63 70 51 64 36"/>
+      <path d="M38 38 C29 45 21 55 18 66 C16 77 20 86 29 91"/>
+      <path d="M90 38 C99 45 107 55 110 66 C112 77 108 86 99 91"/>
+      <path d="M64 128 C64 141 64 155 64 168"/>
+      <path d="M47 134 C44 139 43 145 44 149"/>
+      <path d="M81 134 C84 139 85 145 84 149"/>
+    </g>
+    <g fill="url(#dv-fleur-gold)" stroke="#8a6a2f" stroke-width="2.3" stroke-linejoin="round">
+      <path d="M28 104 C46 109 82 109 100 104 C103 113 94 119 64 119 C34 119 25 113 28 104 Z"/>
+    </g>
+    <g fill="none" stroke="#e9d8a6" stroke-width="1.39" stroke-linecap="round" opacity="0.75">
+      <path d="M36 108 C48 111 58 112 64 112 C70 112 80 111 92 108"/>
+    </g>
+    <g fill="#8a6a2f" stroke="#e9d8a6" stroke-width="1.7" stroke-linejoin="round">
+      <path d="M64 100 L72 111 L64 123 L56 111 Z"/>
+    </g>
+    <g fill="none" stroke="#e9d8a6" stroke-width="1.53" opacity="0.9">
+      <circle cx="64" cy="111" r="2.2"/>
+      <circle cx="41" cy="112.5" r="1.4" fill="#e9d8a6"/>
+      <circle cx="87" cy="112.5" r="1.4" fill="#e9d8a6"/>
+    </g>
+  </g>
+  <path d="M600 6 L630 40 L600 74 L570 40 Z" fill="#0b0c0f" fill-opacity="0.58" stroke="url(#dv-gold)" stroke-width="2.0" stroke-linejoin="round"/>
+  <path d="M600 14 L622 40 L600 66 L578 40 Z" fill="none" stroke="#e9d8a6" stroke-width="1.0" opacity="0.7"/>
+  <circle cx="600" cy="32" r="8" fill="#0b0c0f" fill-opacity="0.5" stroke="#e9d8a6" stroke-width="0.9" opacity="0.85"/>
+  <g fill="none" stroke="url(#dv-gold)" stroke-width="2.6" stroke-linecap="round">
+    <path d="M600 20 L600 64"/>
+    <path d="M585 31 L615 31"/>
+  </g>
+  <g fill="#e9d8a6" stroke="#8a6a2f" stroke-width="0.5">
+    <path d="M600 11 L603.6 17 L600 23 L596.4 17 Z"/>
+    <path d="M582 25 L586 31 L582 37 L578 31 Z"/>
+    <path d="M618 25 L622 31 L618 37 L614 31 Z"/>
+    <path d="M600 62 L603.6 67 L600 72 L596.4 67 Z"/>
+  </g>
+  <circle cx="600" cy="31" r="2.8" fill="#e9d8a6" stroke="#8a6a2f" stroke-width="0.5"/>
+  <circle cx="600" cy="2.6" r="1.4" fill="#e9d8a6" opacity="0.8"/>
+  <circle cx="600" cy="77.4" r="1.4" fill="#e9d8a6" opacity="0.8"/>
+</svg>

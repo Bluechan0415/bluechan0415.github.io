@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="rw-title rw-desc">
+  <title id="rw-title">Gothic rose window</title>
+  <desc id="rw-desc">An original twelve-fold gothic rose window in antique gold: an outer arcade of trefoil lancets, a ring of quatrefoil petals, a crown of twelve cross roundels, and a haloed fleur-de-lis at the centre. Transparent field; made to sit behind dark sections at low opacity or rotate slowly.</desc>
+  <defs>
+    <linearGradient id="rw-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2e6c2"/>
+      <stop offset="0.35" stop-color="#dcbe7c"/>
+      <stop offset="0.68" stop-color="#c9a45c"/>
+      <stop offset="1" stop-color="#96753a"/>
+    </linearGradient>
+    <linearGradient id="rw-fleur-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7ecc9"/>
+      <stop offset="0.34" stop-color="#e0c27e"/>
+      <stop offset="0.68" stop-color="#c9a45c"/>
+      <stop offset="1" stop-color="#9b7939"/>
+    </linearGradient>
+    <radialGradient id="rw-ink" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#0b0c0f" stop-opacity="0.86"/>
+      <stop offset="0.58" stop-color="#0b0c0f" stop-opacity="0.72"/>
+      <stop offset="0.86" stop-color="#0b0c0f" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#0b0c0f" stop-opacity="0.08"/>
+    </radialGradient>
+    <clipPath id="rw-bay-clip">
+      <path d="M-43 -354 L-43 -388 C-43 -407 -25 -422 0 -431 C25 -422 43 -407 43 -388 L43 -354 Z"/>
+    </clipPath>
+
+    <g id="rw-bay" transform="translate(500 500)">
+      <path d="M-56 -348 L-56 -388 C-56 -410 -33 -431 0 -441 C33 -431 56 -410 56 -388 L56 -348 Z" fill="#0b0c0f" fill-opacity="0.2" stroke="url(#rw-gold)" stroke-width="2.3"/>
+      <path d="M-43 -354 L-43 -388 C-43 -407 -25 -422 0 -431 C25 -422 43 -407 43 -388 L43 -354 Z" fill="none" stroke="#e9d8a6" stroke-width="1.1" opacity="0.8"/>
+      <g clip-path="url(#rw-bay-clip)">
+        <circle cx="0" cy="-390" r="22" fill="#0b0c0f" fill-opacity="0.38" stroke="url(#rw-gold)" stroke-width="1.8"/>
+        <g fill="#e9d8a6" fill-opacity="0.09" stroke="#e9d8a6" stroke-width="1.05">
+          <circle cx="0" cy="-400.5" r="11"/>
+          <circle cx="0" cy="-379.5" r="11"/>
+          <circle cx="10.5" cy="-390" r="11"/>
+          <circle cx="-10.5" cy="-390" r="11"/>
+        </g>
+        <circle cx="0" cy="-390" r="3.1" fill="#e9d8a6" opacity="0.92"/>
+        <g fill="#c9a45c" fill-opacity="0.14" stroke="#e9d8a6" stroke-width="1.0">
+          <path d="M32.5 -401 C27.5 -394 27.5 -384 32.5 -377 C37.5 -384 37.5 -394 32.5 -401 Z"/>
+          <path d="M-32.5 -401 C-37.5 -394 -37.5 -384 -32.5 -377 C-27.5 -384 -27.5 -394 -32.5 -401 Z"/>
+        </g>
+        <path d="M0 -428 L0 -414 M-5 -423 L5 -423" fill="none" stroke="#e9d8a6" stroke-width="1.9" stroke-linecap="round"/>
+        <path d="M0 -427 L2.5 -424 L0 -421 L-2.5 -424 Z" fill="#e9d8a6"/>
+        <path d="M0 -365 L4 -360 L0 -355 L-4 -360 Z" fill="#c9a45c" fill-opacity="0.4" stroke="#e9d8a6" stroke-width="0.9"/>
+      </g>
+      <path d="M0 -453 L6 -447 L0 -441 L-6 -447 Z" fill="#e9d8a6" stroke="#8a6a2f" stroke-width="0.7"/>
+    </g>
+
+    <g id="rw-mullion" transform="translate(500 500)">
+      <path d="M0 -349 L0 -444" fill="none" stroke="#c9a45c" stroke-width="1.0" opacity="0.6"/>
+      <path d="M0 -404 L6 -398 L0 -384 L-6 -398 Z" fill="#c9a45c" fill-opacity="0.18" stroke="#e9d8a6" stroke-width="1.0"/>
+      <circle cx="0" cy="-425" r="4.2" fill="#0b0c0f" fill-opacity="0.35" stroke="#c9a45c" stroke-width="1.0"/>
+      <circle cx="0" cy="-369" r="3.4" fill="#e9d8a6" fill-opacity="0.65"/>
+      <path d="M0 -451 L4 -446 L0 -441 L-4 -446 Z" fill="#e9d8a6" opacity="0.9"/>
+    </g>
+
+    <g id="rw-petal" transform="translate(500 500)">
+      <path d="M0 -330 C22 -315 44 -290 50 -260 C56 -233 42 -197 0 -165 C-42 -197 -56 -233 -50 -260 C-44 -290 -22 -315 0 -330 Z" fill="#0b0c0f" fill-opacity="0.17" stroke="url(#rw-gold)" stroke-width="2.4"/>
+      <path d="M0 -314 C19 -301 35 -281 40 -258 C45 -233 33 -204 0 -181 C-33 -204 -45 -233 -40 -258 C-35 -281 -19 -301 0 -314 Z" fill="none" stroke="#e9d8a6" stroke-width="1.1" opacity="0.72"/>
+      <circle cx="0" cy="-251" r="27" fill="none" stroke="#e9d8a6" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="0.1 10.51" opacity="0.62"/>
+      <circle cx="0" cy="-251" r="19" fill="#0b0c0f" fill-opacity="0.4" stroke="url(#rw-gold)" stroke-width="1.8"/>
+      <g fill="#e9d8a6" fill-opacity="0.1" stroke="#e9d8a6" stroke-width="1.0">
+        <circle cx="0" cy="-259.5" r="9"/>
+        <circle cx="0" cy="-242.5" r="9"/>
+        <circle cx="-8.5" cy="-251" r="9"/>
+        <circle cx="8.5" cy="-251" r="9"/>
+      </g>
+      <circle cx="0" cy="-251" r="3" fill="#e9d8a6" opacity="0.92"/>
+      <path d="M0 -311 L0 -295 M-6 -305 L6 -305" fill="none" stroke="#e9d8a6" stroke-width="1.9" stroke-linecap="round"/>
+      <path d="M0 -314 L3 -308 L0 -302 L-3 -308 Z" fill="#e9d8a6"/>
+      <g fill="#c9a45c" fill-opacity="0.26" stroke="#e9d8a6" stroke-width="0.95">
+        <path d="M0 -222 C5 -215 7 -206 0 -190 C-7 -206 -5 -215 0 -222 Z"/>
+        <path d="M0 -216 C6 -211 11 -203 13 -194 C7 -198 2 -204 0 -210 Z"/>
+        <path d="M0 -216 C-6 -211 -11 -203 -13 -194 C-7 -198 -2 -204 0 -210 Z"/>
+      </g>
+      <path d="M0 -178 L3.2 -173 L0 -168 L-3.2 -173 Z" fill="#e9d8a6" fill-opacity="0.75" stroke="#8a6a2f" stroke-width="0.6"/>
+      <circle cx="0" cy="-287" r="1.5" fill="#e9d8a6" opacity="0.6"/>
+      <circle cx="0" cy="-338" r="2.2" fill="#e9d8a6" opacity="0.8"/>
+    </g>
+
+    <g id="rw-spandrel" transform="translate(500 500)">
+      <path d="M0 -165 L0 -331" fill="none" stroke="#c9a45c" stroke-width="1.0" opacity="0.5"/>
+      <path d="M0 -311.5 C0 -304.02 2.63 -300 7.5 -300 C2.63 -300 0 -295.98 0 -288.5 C0 -295.98 -2.63 -300 -7.5 -300 C-2.63 -300 0 -304.02 0 -311.5 Z" fill="#e9d8a6" fill-opacity="0.88" stroke="#8a6a2f" stroke-width="0.55"/>
+      <path d="M0 -238 L3.4 -229 L0 -220 L-3.4 -229 Z" fill="#e9d8a6" fill-opacity="0.8"/>
+      <circle cx="0" cy="-278" r="1.8" fill="#e9d8a6" opacity="0.7"/>
+      <circle cx="0" cy="-321" r="1.8" fill="#e9d8a6" opacity="0.65"/>
+    </g>
+
+    <g id="rw-roundel" transform="translate(500 500)">
+      <circle cx="0" cy="-130" r="20" fill="#0b0c0f" fill-opacity="0.38" stroke="url(#rw-gold)" stroke-width="1.8"/>
+      <circle cx="0" cy="-130" r="15.5" fill="none" stroke="#e9d8a6" stroke-width="1.0" opacity="0.8"/>
+      <path d="M0 -140 L0 -120 M-6 -134 L6 -134" fill="none" stroke="#e9d8a6" stroke-width="2.0" stroke-linecap="round"/>
+      <path d="M0 -145 L2.8 -141 L0 -137 L-2.8 -141 Z" fill="#e9d8a6"/>
+      <circle cx="-6" cy="-134" r="1.9" fill="#e9d8a6"/>
+      <circle cx="6" cy="-134" r="1.9" fill="#e9d8a6"/>
+      <circle cx="0" cy="-130" r="2.2" fill="#e9d8a6"/>
+    </g>
+
+    <g id="rw-spark" transform="translate(500 500)">
+      <path d="M0 -136.4 C0 -132.24 1.54 -130 4.4 -130 C1.54 -130 0 -127.76 0 -123.6 C0 -127.76 -1.54 -130 -4.4 -130 C-1.54 -130 0 -132.24 0 -136.4 Z" fill="#e9d8a6" fill-opacity="0.8" stroke="#8a6a2f" stroke-width="0.5"/>
+      <circle cx="0" cy="-130" r="1.2" fill="#0b0c0f" opacity="0.55"/>
+    </g>
+  </defs>
+
+  <!-- outer rim: hairlines, jewelled tick band and bead course -->
+  <g fill="none">
+    <circle cx="500" cy="500" r="496" stroke="#e9d8a6" stroke-width="0.8" opacity="0.45"/>
+    <circle cx="500" cy="500" r="488" stroke="url(#rw-gold)" stroke-width="2.1"/>
+    <circle cx="500" cy="500" r="480" stroke="#e9d8a6" stroke-width="1.0" opacity="0.8"/>
+    <circle cx="500" cy="500" r="471" stroke="#e9d8a6" stroke-width="14" opacity="0.62" stroke-dasharray="1.2 48.05"/>
+    <circle cx="500" cy="500" r="460" stroke="#e9d8a6" stroke-width="2.7" stroke-linecap="round" opacity="0.8" stroke-dasharray="0.1 48.07"/>
+    <circle cx="500" cy="500" r="452" stroke="url(#rw-gold)" stroke-width="2.0"/>
+    <circle cx="500" cy="500" r="444" stroke="#e9d8a6" stroke-width="1.2" opacity="0.75"/>
+  </g>
+
+  <!-- outer arcade: twelve quatrefoil lancets -->
+  <g>
+        <use href="#rw-bay" transform="rotate(0 500 500)"/>
+        <use href="#rw-bay" transform="rotate(30 500 500)"/>
+        <use href="#rw-bay" transform="rotate(60 500 500)"/>
+        <use href="#rw-bay" transform="rotate(90 500 500)"/>
+        <use href="#rw-bay" transform="rotate(120 500 500)"/>
+        <use href="#rw-bay" transform="rotate(150 500 500)"/>
+        <use href="#rw-bay" transform="rotate(180 500 500)"/>
+        <use href="#rw-bay" transform="rotate(210 500 500)"/>
+        <use href="#rw-bay" transform="rotate(240 500 500)"/>
+        <use href="#rw-bay" transform="rotate(270 500 500)"/>
+        <use href="#rw-bay" transform="rotate(300 500 500)"/>
+        <use href="#rw-bay" transform="rotate(330 500 500)"/>
+  </g>
+  <g>
+        <use href="#rw-mullion" transform="rotate(15 500 500)"/>
+        <use href="#rw-mullion" transform="rotate(45 500 500)"/>
+        <use href="#rw-mullion" transform="rotate(75 500 500)"/>
+        <use href="#rw-mullion" transform="rotate(105 500 500)"/>
+        <use href="#rw-mullion" transform="rotate(135 500 500)"/>
+        <use href="#rw-mullion" transform="rotate(165 500 500)"/>
+        <use href="#rw-mullion" transform="rotate(195 500 500)"/>
+        <use href="#rw-mullion" transform="rotate(225 500 500)"/>
+        <use href="#rw-mullion" transform="rotate(255 500 500)"/>
+        <use href="#rw-mullion" transform="rotate(285 500 500)"/>
+        <use href="#rw-mullion" transform="rotate(315 500 500)"/>
+        <use href="#rw-mullion" transform="rotate(345 500 500)"/>
+  </g>
+
+  <!-- arcade / petal separator rings -->
+  <g fill="none">
+    <circle cx="500" cy="500" r="345" stroke="url(#rw-gold)" stroke-width="2.4"/>
+    <circle cx="500" cy="500" r="338" stroke="#e9d8a6" stroke-width="1.0" opacity="0.78"/>
+    <circle cx="500" cy="500" r="331" stroke="url(#rw-gold)" stroke-width="1.9"/>
+  </g>
+
+  <!-- twelve great quatrefoil petals -->
+  <g>
+        <use href="#rw-petal" transform="rotate(0 500 500)"/>
+        <use href="#rw-petal" transform="rotate(30 500 500)"/>
+        <use href="#rw-petal" transform="rotate(60 500 500)"/>
+        <use href="#rw-petal" transform="rotate(90 500 500)"/>
+        <use href="#rw-petal" transform="rotate(120 500 500)"/>
+        <use href="#rw-petal" transform="rotate(150 500 500)"/>
+        <use href="#rw-petal" transform="rotate(180 500 500)"/>
+        <use href="#rw-petal" transform="rotate(210 500 500)"/>
+        <use href="#rw-petal" transform="rotate(240 500 500)"/>
+        <use href="#rw-petal" transform="rotate(270 500 500)"/>
+        <use href="#rw-petal" transform="rotate(300 500 500)"/>
+        <use href="#rw-petal" transform="rotate(330 500 500)"/>
+  </g>
+  <g>
+        <use href="#rw-spandrel" transform="rotate(15 500 500)"/>
+        <use href="#rw-spandrel" transform="rotate(45 500 500)"/>
+        <use href="#rw-spandrel" transform="rotate(75 500 500)"/>
+        <use href="#rw-spandrel" transform="rotate(105 500 500)"/>
+        <use href="#rw-spandrel" transform="rotate(135 500 500)"/>
+        <use href="#rw-spandrel" transform="rotate(165 500 500)"/>
+        <use href="#rw-spandrel" transform="rotate(195 500 500)"/>
+        <use href="#rw-spandrel" transform="rotate(225 500 500)"/>
+        <use href="#rw-spandrel" transform="rotate(255 500 500)"/>
+        <use href="#rw-spandrel" transform="rotate(285 500 500)"/>
+        <use href="#rw-spandrel" transform="rotate(315 500 500)"/>
+        <use href="#rw-spandrel" transform="rotate(345 500 500)"/>
+  </g>
+
+  <!-- petal / roundel separator rings -->
+  <g fill="none">
+    <circle cx="500" cy="500" r="162" stroke="url(#rw-gold)" stroke-width="2.2"/>
+    <circle cx="500" cy="500" r="156" stroke="#e9d8a6" stroke-width="1.0" opacity="0.8"/>
+    <circle cx="500" cy="500" r="150" stroke="url(#rw-gold)" stroke-width="1.8"/>
+    <circle cx="500" cy="500" r="143" stroke="#e9d8a6" stroke-width="2.2" stroke-linecap="round" opacity="0.55" stroke-dasharray="0.1 14.87"/>
+  </g>
+
+  <!-- crown of twelve cross roundels and twelve sparks -->
+  <g>
+        <use href="#rw-roundel" transform="rotate(0 500 500)"/>
+        <use href="#rw-roundel" transform="rotate(30 500 500)"/>
+        <use href="#rw-roundel" transform="rotate(60 500 500)"/>
+        <use href="#rw-roundel" transform="rotate(90 500 500)"/>
+        <use href="#rw-roundel" transform="rotate(120 500 500)"/>
+        <use href="#rw-roundel" transform="rotate(150 500 500)"/>
+        <use href="#rw-roundel" transform="rotate(180 500 500)"/>
+        <use href="#rw-roundel" transform="rotate(210 500 500)"/>
+        <use href="#rw-roundel" transform="rotate(240 500 500)"/>
+        <use href="#rw-roundel" transform="rotate(270 500 500)"/>
+        <use href="#rw-roundel" transform="rotate(300 500 500)"/>
+        <use href="#rw-roundel" transform="rotate(330 500 500)"/>
+  </g>
+  <g>
+        <use href="#rw-spark" transform="rotate(15 500 500)"/>
+        <use href="#rw-spark" transform="rotate(45 500 500)"/>
+        <use href="#rw-spark" transform="rotate(75 500 500)"/>
+        <use href="#rw-spark" transform="rotate(105 500 500)"/>
+        <use href="#rw-spark" transform="rotate(135 500 500)"/>
+        <use href="#rw-spark" transform="rotate(165 500 500)"/>
+        <use href="#rw-spark" transform="rotate(195 500 500)"/>
+        <use href="#rw-spark" transform="rotate(225 500 500)"/>
+        <use href="#rw-spark" transform="rotate(255 500 500)"/>
+        <use href="#rw-spark" transform="rotate(285 500 500)"/>
+        <use href="#rw-spark" transform="rotate(315 500 500)"/>
+        <use href="#rw-spark" transform="rotate(345 500 500)"/>
+  </g>
+
+  <!-- centre: halo rails, sun-star, fleur-de-lis -->
+  <g fill="none">
+    <circle cx="500" cy="500" r="104" stroke="url(#rw-gold)" stroke-width="2.2"/>
+    <circle cx="500" cy="500" r="98" stroke="#e9d8a6" stroke-width="1.0" opacity="0.82"/>
+    <circle cx="500" cy="500" r="87" stroke="#e9d8a6" stroke-width="16" opacity="0.68" stroke-dasharray="1.1 10.16"/>
+  </g>
+  <g>
+    <circle cx="500" cy="500" r="78" fill="url(#rw-ink)" stroke="url(#rw-gold)" stroke-width="1.8"/>
+    <path d="M500 432 Q492.8 523.88 538.89 461.11 Q476.12 507.2 568 500 Q476.12 492.8 538.89 538.89 Q492.8 476.12 500 568 Q507.2 476.12 461.11 538.89 Q523.88 492.8 432 500 Q523.88 507.2 461.11 461.11 Q507.2 523.88 500 432 Z" fill="#e9d8a6" fill-opacity="0.1" stroke="#c9a45c" stroke-width="0.9" opacity="0.8"/>
+    <g transform="translate(500 500) scale(0.67) translate(-64 -96)">
+
+    <g fill="url(#rw-fleur-gold)" stroke="#8a6a2f" stroke-width="1.35" stroke-linejoin="round">
+      <path d="M58 104 C42 105 24 99 14 86 C4 72 5 53 15 41 C22 32 32 28 41 30 C33 35 26 42 23 51 C18 64 20 77 29 87 C36 94 46 98 57 100 Z"/>
+      <path d="M70 104 C86 105 104 99 114 86 C124 72 123 53 113 41 C106 32 96 28 87 30 C95 35 102 42 105 51 C110 64 108 77 99 87 C92 94 82 98 71 100 Z"/>
+      <path d="M64 16 C58 33 44 49 43 70 C42 88 51 100 64 108 C77 100 86 88 85 70 C84 49 70 33 64 16 Z"/>
+      <path d="M58 119 C58 137 60 158 64 178 C68 158 70 137 70 119 Z"/>
+      <path d="M55 121 C47 127 40 136 39 145 C38 151 43 154 47 152 C46 147 48 141 53 135 C56 131 59 127 61 123 Z"/>
+      <path d="M73 121 C81 127 88 136 89 145 C90 151 85 154 81 152 C82 147 80 141 75 135 C72 131 69 127 67 123 Z"/>
+    </g>
+    <g fill="none" stroke="#e9d8a6" stroke-width="1.05" stroke-linecap="round" opacity="0.82">
+      <path d="M64 36 C58 51 51 63 51 74 C51 86 57 94 64 100 C71 94 77 86 77 74 C77 63 70 51 64 36"/>
+      <path d="M38 38 C29 45 21 55 18 66 C16 77 20 86 29 91"/>
+      <path d="M90 38 C99 45 107 55 110 66 C112 77 108 86 99 91"/>
+      <path d="M64 128 C64 141 64 155 64 168"/>
+      <path d="M47 134 C44 139 43 145 44 149"/>
+      <path d="M81 134 C84 139 85 145 84 149"/>
+    </g>
+    <g fill="url(#rw-fleur-gold)" stroke="#8a6a2f" stroke-width="1.35" stroke-linejoin="round">
+      <path d="M28 104 C46 109 82 109 100 104 C103 113 94 119 64 119 C34 119 25 113 28 104 Z"/>
+    </g>
+    <g fill="none" stroke="#e9d8a6" stroke-width="0.86" stroke-linecap="round" opacity="0.75">
+      <path d="M36 108 C48 111 58 112 64 112 C70 112 80 111 92 108"/>
+    </g>
+    <g fill="#8a6a2f" stroke="#e9d8a6" stroke-width="1.05" stroke-linejoin="round">
+      <path d="M64 100 L72 111 L64 123 L56 111 Z"/>
+    </g>
+    <g fill="none" stroke="#e9d8a6" stroke-width="0.95" opacity="0.9">
+      <circle cx="64" cy="111" r="2.2"/>
+      <circle cx="41" cy="112.5" r="1.4" fill="#e9d8a6"/>
+      <circle cx="87" cy="112.5" r="1.4" fill="#e9d8a6"/>
+    </g>
+    </g>
+    <g fill="#e9d8a6" opacity="0.9">
+      <path d="M455 448 C455 452.55 456.82 455 460.2 455 C456.82 455 455 457.45 455 462 C455 457.45 453.18 455 449.8 455 C453.18 455 455 452.55 455 448 Z"/>
+      <path d="M545 448 C545 452.55 546.82 455 550.2 455 C546.82 455 545 457.45 545 462 C545 457.45 543.18 455 539.8 455 C543.18 455 545 452.55 545 448 Z"/>
+      <path d="M455 538 C455 542.55 456.82 545 460.2 545 C456.82 545 455 547.45 455 552 C455 547.45 453.18 545 449.8 545 C453.18 545 455 542.55 455 538 Z"/>
+      <path d="M545 538 C545 542.55 546.82 545 550.2 545 C546.82 545 545 547.45 545 552 C545 547.45 543.18 545 539.8 545 C543.18 545 545 542.55 545 538 Z"/>
+    </g>
+    <circle cx="500" cy="430" r="2.2" fill="#e9d8a6" opacity="0.85"/>
+    <circle cx="500" cy="570" r="2.2" fill="#e9d8a6" opacity="0.85"/>
+    <circle cx="430" cy="500" r="2.2" fill="#e9d8a6" opacity="0.85"/>
+    <circle cx="570" cy="500" r="2.2" fill="#e9d8a6" opacity="0.85"/>
+  </g>
+</svg>

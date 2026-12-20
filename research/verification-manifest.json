@@ -1,0 +1,3108 @@
+{
+  "generator": "research/verify-manifest.cjs",
+  "generatedAt": "2026-12-20T10:46:45.871Z",
+  "passed": true,
+  "issueCount": 0,
+  "issues": [],
+  "checks": [
+    {
+      "name": "gallery.json starts with a UTF-8 BOM",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "credits.md starts with a UTF-8 BOM",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "gallery.json does not look like UTF-8 (em dash missing)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "gallery.json JSON.parse",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "top-level hero/featured/items",
+      "ok": true,
+      "detail": "items=20"
+    },
+    {
+      "name": "20 gallery items",
+      "ok": true,
+      "detail": "got 20"
+    },
+    {
+      "name": "items in plan order",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-base missing keys: ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item 0 slug official-base != plan official-base",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-base title mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-base category mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-base artist mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-base sourceLabel mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-base sourceUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-base alt mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-base caption mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-base postUrl should be null, got null",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-base full path mismatch: assets/images/full/official-base.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-base thumb path mismatch: assets/images/thumbs/official-base.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-base bad width/height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-rigging missing keys: ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item 1 slug official-rigging != plan official-rigging",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-rigging title mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-rigging category mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-rigging artist mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-rigging sourceLabel mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-rigging sourceUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-rigging alt mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-rigging caption mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-rigging postUrl should be null, got null",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-rigging full path mismatch: assets/images/full/official-rigging.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-rigging thumb path mismatch: assets/images/thumbs/official-rigging.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-rigging bad width/height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-debut-square missing keys: ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item 2 slug official-debut-square != plan official-debut-square",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-debut-square title mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-debut-square category mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-debut-square artist mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-debut-square sourceLabel mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-debut-square sourceUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-debut-square alt mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-debut-square caption mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-debut-square postUrl should be null, got null",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-debut-square full path mismatch: assets/images/full/official-debut-square.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-debut-square thumb path mismatch: assets/images/thumbs/official-debut-square.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-debut-square bad width/height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-keyvisual missing keys: ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item 3 slug official-keyvisual != plan official-keyvisual",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-keyvisual title mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-keyvisual category mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-keyvisual artist mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-keyvisual sourceLabel mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-keyvisual sourceUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-keyvisual alt mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-keyvisual caption mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-keyvisual postUrl should be null, got null",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-keyvisual full path mismatch: assets/images/full/official-keyvisual.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-keyvisual thumb path mismatch: assets/images/thumbs/official-keyvisual.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-keyvisual bad width/height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-expressions missing keys: ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item 4 slug official-expressions != plan official-expressions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-expressions title mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-expressions category mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-expressions artist mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-expressions sourceLabel mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-expressions sourceUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-expressions alt mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-expressions caption mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-expressions postUrl should be null, got null",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-expressions full path mismatch: assets/images/full/official-expressions.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-expressions thumb path mismatch: assets/images/thumbs/official-expressions.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-expressions bad width/height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-concept missing keys: ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item 5 slug official-concept != plan official-concept",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-concept title mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-concept category mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-concept artist mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-concept sourceLabel mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-concept sourceUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-concept alt mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-concept caption mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-concept postUrl should be null, got null",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-concept full path mismatch: assets/images/full/official-concept.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-concept thumb path mismatch: assets/images/thumbs/official-concept.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item official-concept bad width/height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-forgiven missing keys: ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item 6 slug skin-forgiven != plan skin-forgiven",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-forgiven title mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-forgiven category mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-forgiven artist mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-forgiven sourceLabel mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-forgiven sourceUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-forgiven alt mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-forgiven caption mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-forgiven postUrl should be null, got null",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-forgiven full path mismatch: assets/images/full/skin-forgiven.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-forgiven thumb path mismatch: assets/images/thumbs/skin-forgiven.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-forgiven bad width/height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-one missing keys: ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item 7 slug skin-promo-one != plan skin-promo-one",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-one title mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-one category mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-one artist mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-one sourceLabel mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-one sourceUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-one alt mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-one caption mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-one postUrl should be null, got null",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-one full path mismatch: assets/images/full/skin-promo-one.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-one thumb path mismatch: assets/images/thumbs/skin-promo-one.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-one bad width/height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-two missing keys: ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item 8 slug skin-promo-two != plan skin-promo-two",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-two title mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-two category mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-two artist mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-two sourceLabel mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-two sourceUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-two alt mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-two caption mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-two postUrl should be null, got null",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-two full path mismatch: assets/images/full/skin-promo-two.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-two thumb path mismatch: assets/images/thumbs/skin-promo-two.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item skin-promo-two bad width/height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item apostle-at-rest missing keys: ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item 9 slug apostle-at-rest != plan apostle-at-rest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item apostle-at-rest title mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item apostle-at-rest category mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item apostle-at-rest artist mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item apostle-at-rest sourceLabel mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item apostle-at-rest sourceUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item apostle-at-rest alt mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item apostle-at-rest caption mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item apostle-at-rest postUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item apostle-at-rest full path mismatch: assets/images/full/apostle-at-rest.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item apostle-at-rest thumb path mismatch: assets/images/thumbs/apostle-at-rest.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item apostle-at-rest bad width/height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item prayer-before-dust missing keys: ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item 10 slug prayer-before-dust != plan prayer-before-dust",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item prayer-before-dust title mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item prayer-before-dust category mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item prayer-before-dust artist mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item prayer-before-dust sourceLabel mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item prayer-before-dust sourceUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item prayer-before-dust alt mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item prayer-before-dust caption mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item prayer-before-dust postUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item prayer-before-dust full path mismatch: assets/images/full/prayer-before-dust.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item prayer-before-dust thumb path mismatch: assets/images/thumbs/prayer-before-dust.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item prayer-before-dust bad width/height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item not-yet-worthy missing keys: ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item 11 slug not-yet-worthy != plan not-yet-worthy",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item not-yet-worthy title mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item not-yet-worthy category mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item not-yet-worthy artist mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item not-yet-worthy sourceLabel mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item not-yet-worthy sourceUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item not-yet-worthy alt mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item not-yet-worthy caption mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item not-yet-worthy postUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item not-yet-worthy full path mismatch: assets/images/full/not-yet-worthy.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item not-yet-worthy thumb path mismatch: assets/images/thumbs/not-yet-worthy.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item not-yet-worthy bad width/height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item spilled-light missing keys: ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item 12 slug spilled-light != plan spilled-light",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item spilled-light title mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item spilled-light category mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item spilled-light artist mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item spilled-light sourceLabel mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item spilled-light sourceUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item spilled-light alt mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item spilled-light caption mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item spilled-light postUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item spilled-light full path mismatch: assets/images/full/spilled-light.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item spilled-light thumb path mismatch: assets/images/thumbs/spilled-light.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item spilled-light bad width/height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item bucket-of-sorrows missing keys: ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item 13 slug bucket-of-sorrows != plan bucket-of-sorrows",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item bucket-of-sorrows title mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item bucket-of-sorrows category mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item bucket-of-sorrows artist mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item bucket-of-sorrows sourceLabel mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item bucket-of-sorrows sourceUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item bucket-of-sorrows alt mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item bucket-of-sorrows caption mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item bucket-of-sorrows postUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item bucket-of-sorrows full path mismatch: assets/images/full/bucket-of-sorrows.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item bucket-of-sorrows thumb path mismatch: assets/images/thumbs/bucket-of-sorrows.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item bucket-of-sorrows bad width/height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-hands missing keys: ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item 14 slug commanders-hands != plan commanders-hands",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-hands title mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-hands category mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-hands artist mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-hands sourceLabel mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-hands sourceUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-hands alt mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-hands caption mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-hands postUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-hands full path mismatch: assets/images/full/commanders-hands.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-hands thumb path mismatch: assets/images/thumbs/commanders-hands.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-hands bad width/height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item sisters-in-repose missing keys: ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item 15 slug sisters-in-repose != plan sisters-in-repose",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item sisters-in-repose title mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item sisters-in-repose category mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item sisters-in-repose artist mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item sisters-in-repose sourceLabel mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item sisters-in-repose sourceUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item sisters-in-repose alt mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item sisters-in-repose caption mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item sisters-in-repose postUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item sisters-in-repose full path mismatch: assets/images/full/sisters-in-repose.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item sisters-in-repose thumb path mismatch: assets/images/thumbs/sisters-in-repose.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item sisters-in-repose bad width/height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item beneath-cloudless-sky missing keys: ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item 16 slug beneath-cloudless-sky != plan beneath-cloudless-sky",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item beneath-cloudless-sky title mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item beneath-cloudless-sky category mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item beneath-cloudless-sky artist mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item beneath-cloudless-sky sourceLabel mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item beneath-cloudless-sky sourceUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item beneath-cloudless-sky alt mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item beneath-cloudless-sky caption mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item beneath-cloudless-sky postUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item beneath-cloudless-sky full path mismatch: assets/images/full/beneath-cloudless-sky.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item beneath-cloudless-sky thumb path mismatch: assets/images/thumbs/beneath-cloudless-sky.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item beneath-cloudless-sky bad width/height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item golden-hour-spun missing keys: ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item 17 slug golden-hour-spun != plan golden-hour-spun",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item golden-hour-spun title mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item golden-hour-spun category mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item golden-hour-spun artist mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item golden-hour-spun sourceLabel mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item golden-hour-spun sourceUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item golden-hour-spun alt mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item golden-hour-spun caption mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item golden-hour-spun postUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item golden-hour-spun full path mismatch: assets/images/full/golden-hour-spun.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item golden-hour-spun thumb path mismatch: assets/images/thumbs/golden-hour-spun.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item golden-hour-spun bad width/height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-table missing keys: ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item 18 slug commanders-table != plan commanders-table",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-table title mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-table category mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-table artist mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-table sourceLabel mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-table sourceUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-table alt mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-table caption mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-table postUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-table full path mismatch: assets/images/full/commanders-table.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-table thumb path mismatch: assets/images/thumbs/commanders-table.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item commanders-table bad width/height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item earnest-offering missing keys: ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item 19 slug earnest-offering != plan earnest-offering",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item earnest-offering title mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item earnest-offering category mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item earnest-offering artist mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item earnest-offering sourceLabel mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item earnest-offering sourceUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item earnest-offering alt mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item earnest-offering caption mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item earnest-offering postUrl mismatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item earnest-offering full path mismatch: assets/images/full/earnest-offering.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item earnest-offering thumb path mismatch: assets/images/thumbs/earnest-offering.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "item earnest-offering bad width/height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "duplicate slugs in items",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero required keys",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero attribution matches plan",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero asset paths",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "featured required keys",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "featured attribution matches plan",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "featured asset path",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero: assets/images/hero.jpg actual 2000x1125 != manifest 2000x1125",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero: assets/images/hero.jpg width 2000 != 2000",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero-mobile: assets/images/hero-mobile.jpg actual 1200x675 != manifest 1200x675",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero-mobile: assets/images/hero-mobile.jpg width 1200 != 1200",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "og: assets/images/og.jpg actual 1200x630 != manifest 1200x630",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "og: assets/images/og.jpg width 1200 != 1200",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "og: assets/images/og.jpg height 630 > 630",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "og: height 630 != 630",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "featured: assets/images/featured-skin.jpg actual 1000x1500 != manifest 1000x1500",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "featured: assets/images/featured-skin.jpg height 1500 > 1500",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero manifest dims 2000x1125 != 2000x1125",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero mobile dims 1200x675 != 1200x675",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero og dims 1200x630 != 1200x630",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-base: assets/images/full/official-base.jpg actual 1308x1600 != manifest 1308x1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-base: assets/images/full/official-base.jpg 308272 B > 900000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-base: assets/images/full/official-base.jpg longest 1600 > 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-base: assets/images/thumbs/official-base.jpg actual 589x720 != manifest 589x720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-base: assets/images/thumbs/official-base.jpg 72891 B > 250000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-base: assets/images/thumbs/official-base.jpg longest 720 > 720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-base dims differ from processed record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-base upscaled relative to raw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-base longest side 1600 != 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-base larger than full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-rigging: assets/images/full/official-rigging.jpg actual 1422x925 != manifest 1422x925",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-rigging: assets/images/full/official-rigging.jpg 247560 B > 900000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-rigging: assets/images/full/official-rigging.jpg longest 1422 > 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-rigging: assets/images/thumbs/official-rigging.jpg actual 720x468 != manifest 720x468",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-rigging: assets/images/thumbs/official-rigging.jpg 73742 B > 250000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-rigging: assets/images/thumbs/official-rigging.jpg longest 720 > 720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-rigging dims differ from processed record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-rigging upscaled relative to raw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-rigging should equal raw dims (raw <= 1600, no upscale)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-rigging larger than full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-debut-square: assets/images/full/official-debut-square.jpg actual 1082x1082 != manifest 1082x1082",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-debut-square: assets/images/full/official-debut-square.jpg 298578 B > 900000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-debut-square: assets/images/full/official-debut-square.jpg longest 1082 > 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-debut-square: assets/images/thumbs/official-debut-square.jpg actual 720x720 != manifest 720x720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-debut-square: assets/images/thumbs/official-debut-square.jpg 123124 B > 250000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-debut-square: assets/images/thumbs/official-debut-square.jpg longest 720 > 720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-debut-square dims differ from processed record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-debut-square upscaled relative to raw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-debut-square should equal raw dims (raw <= 1600, no upscale)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-debut-square larger than full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-keyvisual: assets/images/full/official-keyvisual.jpg actual 1600x837 != manifest 1600x837",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-keyvisual: assets/images/full/official-keyvisual.jpg 284563 B > 900000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-keyvisual: assets/images/full/official-keyvisual.jpg longest 1600 > 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-keyvisual: assets/images/thumbs/official-keyvisual.jpg actual 720x377 != manifest 720x377",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-keyvisual: assets/images/thumbs/official-keyvisual.jpg 62687 B > 250000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-keyvisual: assets/images/thumbs/official-keyvisual.jpg longest 720 > 720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-keyvisual dims differ from processed record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-keyvisual upscaled relative to raw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-keyvisual longest side 1600 != 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-keyvisual larger than full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-expressions: assets/images/full/official-expressions.jpg actual 480x701 != manifest 480x701",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-expressions: assets/images/full/official-expressions.jpg 99527 B > 900000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-expressions: assets/images/full/official-expressions.jpg longest 701 > 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-expressions: assets/images/thumbs/official-expressions.jpg actual 480x701 != manifest 480x701",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-expressions: assets/images/thumbs/official-expressions.jpg 83061 B > 250000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-expressions: assets/images/thumbs/official-expressions.jpg longest 701 > 720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-expressions dims differ from processed record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-expressions upscaled relative to raw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-expressions should equal raw dims (raw <= 1600, no upscale)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-expressions larger than full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-concept: assets/images/full/official-concept.jpg actual 1600x642 != manifest 1600x642",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-concept: assets/images/full/official-concept.jpg 129189 B > 900000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-concept: assets/images/full/official-concept.jpg longest 1600 > 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-concept: assets/images/thumbs/official-concept.jpg actual 720x289 != manifest 720x289",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-concept: assets/images/thumbs/official-concept.jpg 30328 B > 250000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-concept: assets/images/thumbs/official-concept.jpg longest 720 > 720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-concept dims differ from processed record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-concept upscaled relative to raw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:official-concept longest side 1600 != 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:official-concept larger than full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:skin-forgiven: assets/images/full/skin-forgiven.jpg actual 1000x1500 != manifest 1000x1500",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:skin-forgiven: assets/images/full/skin-forgiven.jpg 244924 B > 900000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:skin-forgiven: assets/images/full/skin-forgiven.jpg longest 1500 > 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:skin-forgiven: assets/images/thumbs/skin-forgiven.jpg actual 480x720 != manifest 480x720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:skin-forgiven: assets/images/thumbs/skin-forgiven.jpg 66774 B > 250000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:skin-forgiven: assets/images/thumbs/skin-forgiven.jpg longest 720 > 720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:skin-forgiven dims differ from processed record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:skin-forgiven upscaled relative to raw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:skin-forgiven should equal raw dims (raw <= 1600, no upscale)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:skin-forgiven larger than full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:skin-promo-one: assets/images/full/skin-promo-one.jpg actual 1198x1599 != manifest 1198x1599",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:skin-promo-one: assets/images/full/skin-promo-one.jpg 288497 B > 900000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:skin-promo-one: assets/images/full/skin-promo-one.jpg longest 1599 > 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:skin-promo-one: assets/images/thumbs/skin-promo-one.jpg actual 539x720 != manifest 539x720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:skin-promo-one: assets/images/thumbs/skin-promo-one.jpg 62131 B > 250000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:skin-promo-one: assets/images/thumbs/skin-promo-one.jpg longest 720 > 720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:skin-promo-one dims differ from processed record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:skin-promo-one upscaled relative to raw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:skin-promo-one should equal raw dims (raw <= 1600, no upscale)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:skin-promo-one larger than full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:skin-promo-two: assets/images/full/skin-promo-two.jpg actual 1198x1599 != manifest 1198x1599",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:skin-promo-two: assets/images/full/skin-promo-two.jpg 226575 B > 900000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:skin-promo-two: assets/images/full/skin-promo-two.jpg longest 1599 > 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:skin-promo-two: assets/images/thumbs/skin-promo-two.jpg actual 539x720 != manifest 539x720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:skin-promo-two: assets/images/thumbs/skin-promo-two.jpg 45749 B > 250000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:skin-promo-two: assets/images/thumbs/skin-promo-two.jpg longest 720 > 720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:skin-promo-two dims differ from processed record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:skin-promo-two upscaled relative to raw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:skin-promo-two should equal raw dims (raw <= 1600, no upscale)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:skin-promo-two larger than full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:apostle-at-rest: assets/images/full/apostle-at-rest.jpg actual 1600x900 != manifest 1600x900",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:apostle-at-rest: assets/images/full/apostle-at-rest.jpg 195448 B > 900000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:apostle-at-rest: assets/images/full/apostle-at-rest.jpg longest 1600 > 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:apostle-at-rest: assets/images/thumbs/apostle-at-rest.jpg actual 720x405 != manifest 720x405",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:apostle-at-rest: assets/images/thumbs/apostle-at-rest.jpg 48103 B > 250000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:apostle-at-rest: assets/images/thumbs/apostle-at-rest.jpg longest 720 > 720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:apostle-at-rest dims differ from processed record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:apostle-at-rest upscaled relative to raw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:apostle-at-rest longest side 1600 != 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:apostle-at-rest larger than full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:prayer-before-dust: assets/images/full/prayer-before-dust.jpg actual 1083x1600 != manifest 1083x1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:prayer-before-dust: assets/images/full/prayer-before-dust.jpg 234579 B > 900000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:prayer-before-dust: assets/images/full/prayer-before-dust.jpg longest 1600 > 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:prayer-before-dust: assets/images/thumbs/prayer-before-dust.jpg actual 487x720 != manifest 487x720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:prayer-before-dust: assets/images/thumbs/prayer-before-dust.jpg 57649 B > 250000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:prayer-before-dust: assets/images/thumbs/prayer-before-dust.jpg longest 720 > 720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:prayer-before-dust dims differ from processed record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:prayer-before-dust upscaled relative to raw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:prayer-before-dust longest side 1600 != 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:prayer-before-dust larger than full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:not-yet-worthy: assets/images/full/not-yet-worthy.jpg actual 1131x1600 != manifest 1131x1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:not-yet-worthy: assets/images/full/not-yet-worthy.jpg 306446 B > 900000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:not-yet-worthy: assets/images/full/not-yet-worthy.jpg longest 1600 > 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:not-yet-worthy: assets/images/thumbs/not-yet-worthy.jpg actual 509x720 != manifest 509x720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:not-yet-worthy: assets/images/thumbs/not-yet-worthy.jpg 73421 B > 250000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:not-yet-worthy: assets/images/thumbs/not-yet-worthy.jpg longest 720 > 720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:not-yet-worthy dims differ from processed record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:not-yet-worthy upscaled relative to raw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:not-yet-worthy longest side 1600 != 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:not-yet-worthy larger than full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:spilled-light: assets/images/full/spilled-light.jpg actual 1600x1338 != manifest 1600x1338",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:spilled-light: assets/images/full/spilled-light.jpg 217353 B > 900000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:spilled-light: assets/images/full/spilled-light.jpg longest 1600 > 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:spilled-light: assets/images/thumbs/spilled-light.jpg actual 720x602 != manifest 720x602",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:spilled-light: assets/images/thumbs/spilled-light.jpg 56225 B > 250000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:spilled-light: assets/images/thumbs/spilled-light.jpg longest 720 > 720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:spilled-light dims differ from processed record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:spilled-light upscaled relative to raw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:spilled-light longest side 1600 != 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:spilled-light larger than full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:bucket-of-sorrows: assets/images/full/bucket-of-sorrows.jpg actual 1600x1600 != manifest 1600x1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:bucket-of-sorrows: assets/images/full/bucket-of-sorrows.jpg 376759 B > 900000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:bucket-of-sorrows: assets/images/full/bucket-of-sorrows.jpg longest 1600 > 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:bucket-of-sorrows: assets/images/thumbs/bucket-of-sorrows.jpg actual 720x720 != manifest 720x720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:bucket-of-sorrows: assets/images/thumbs/bucket-of-sorrows.jpg 90772 B > 250000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:bucket-of-sorrows: assets/images/thumbs/bucket-of-sorrows.jpg longest 720 > 720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:bucket-of-sorrows dims differ from processed record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:bucket-of-sorrows upscaled relative to raw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:bucket-of-sorrows longest side 1600 != 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:bucket-of-sorrows larger than full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:commanders-hands: assets/images/full/commanders-hands.jpg actual 1150x1600 != manifest 1150x1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:commanders-hands: assets/images/full/commanders-hands.jpg 205074 B > 900000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:commanders-hands: assets/images/full/commanders-hands.jpg longest 1600 > 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:commanders-hands: assets/images/thumbs/commanders-hands.jpg actual 518x720 != manifest 518x720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:commanders-hands: assets/images/thumbs/commanders-hands.jpg 58213 B > 250000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:commanders-hands: assets/images/thumbs/commanders-hands.jpg longest 720 > 720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:commanders-hands dims differ from processed record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:commanders-hands upscaled relative to raw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:commanders-hands longest side 1600 != 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:commanders-hands larger than full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:sisters-in-repose: assets/images/full/sisters-in-repose.jpg actual 1084x1600 != manifest 1084x1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:sisters-in-repose: assets/images/full/sisters-in-repose.jpg 212598 B > 900000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:sisters-in-repose: assets/images/full/sisters-in-repose.jpg longest 1600 > 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:sisters-in-repose: assets/images/thumbs/sisters-in-repose.jpg actual 488x720 != manifest 488x720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:sisters-in-repose: assets/images/thumbs/sisters-in-repose.jpg 48718 B > 250000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:sisters-in-repose: assets/images/thumbs/sisters-in-repose.jpg longest 720 > 720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:sisters-in-repose dims differ from processed record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:sisters-in-repose upscaled relative to raw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:sisters-in-repose longest side 1600 != 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:sisters-in-repose larger than full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:beneath-cloudless-sky: assets/images/full/beneath-cloudless-sky.jpg actual 1600x1143 != manifest 1600x1143",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:beneath-cloudless-sky: assets/images/full/beneath-cloudless-sky.jpg 357152 B > 900000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:beneath-cloudless-sky: assets/images/full/beneath-cloudless-sky.jpg longest 1600 > 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:beneath-cloudless-sky: assets/images/thumbs/beneath-cloudless-sky.jpg actual 720x514 != manifest 720x514",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:beneath-cloudless-sky: assets/images/thumbs/beneath-cloudless-sky.jpg 83149 B > 250000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:beneath-cloudless-sky: assets/images/thumbs/beneath-cloudless-sky.jpg longest 720 > 720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:beneath-cloudless-sky dims differ from processed record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:beneath-cloudless-sky upscaled relative to raw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:beneath-cloudless-sky longest side 1600 != 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:beneath-cloudless-sky larger than full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:golden-hour-spun: assets/images/full/golden-hour-spun.jpg actual 1600x1600 != manifest 1600x1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:golden-hour-spun: assets/images/full/golden-hour-spun.jpg 410473 B > 900000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:golden-hour-spun: assets/images/full/golden-hour-spun.jpg longest 1600 > 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:golden-hour-spun: assets/images/thumbs/golden-hour-spun.jpg actual 720x720 != manifest 720x720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:golden-hour-spun: assets/images/thumbs/golden-hour-spun.jpg 111766 B > 250000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:golden-hour-spun: assets/images/thumbs/golden-hour-spun.jpg longest 720 > 720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:golden-hour-spun dims differ from processed record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:golden-hour-spun upscaled relative to raw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:golden-hour-spun longest side 1600 != 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:golden-hour-spun larger than full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:commanders-table: assets/images/full/commanders-table.jpg actual 1104x1600 != manifest 1104x1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:commanders-table: assets/images/full/commanders-table.jpg 298522 B > 900000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:commanders-table: assets/images/full/commanders-table.jpg longest 1600 > 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:commanders-table: assets/images/thumbs/commanders-table.jpg actual 497x720 != manifest 497x720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:commanders-table: assets/images/thumbs/commanders-table.jpg 76545 B > 250000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:commanders-table: assets/images/thumbs/commanders-table.jpg longest 720 > 720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:commanders-table dims differ from processed record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:commanders-table upscaled relative to raw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:commanders-table longest side 1600 != 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:commanders-table larger than full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:earnest-offering: assets/images/full/earnest-offering.jpg actual 905x1105 != manifest 905x1105",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:earnest-offering: assets/images/full/earnest-offering.jpg 138245 B > 900000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:earnest-offering: assets/images/full/earnest-offering.jpg longest 1105 > 1600",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:earnest-offering: assets/images/thumbs/earnest-offering.jpg actual 590x720 != manifest 590x720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:earnest-offering: assets/images/thumbs/earnest-offering.jpg 62865 B > 250000 B budget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:earnest-offering: assets/images/thumbs/earnest-offering.jpg longest 720 > 720",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:earnest-offering dims differ from processed record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:earnest-offering upscaled relative to raw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full:earnest-offering should equal raw dims (raw <= 1600, no upscale)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb:earnest-offering larger than full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full/ has exactly the 20 planned JPEGs",
+      "ok": true,
+      "detail": "actual=20"
+    },
+    {
+      "name": "thumbs/ has exactly the 20 planned JPEGs",
+      "ok": true,
+      "detail": "actual=20"
+    },
+    {
+      "name": "expected 44 inspected images, got 44",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full total <= 900 KB each",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "thumb total <= 250 KB each",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full+thumbs total under 15 MB target",
+      "ok": true,
+      "detail": "6.17 MB"
+    },
+    {
+      "name": "credits: official art note",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "credits: fan art note",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "credits: fan-project disclaimer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "credits: derived images section",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "credits: all 20 works with title, artist, source and post links",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "credits: 20 table rows",
+      "ok": true,
+      "detail": "rows=20"
+    },
+    {
+      "name": "credits: hero work credited",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "jsonParse": {
+    "ok": true,
+    "bytes": 15333,
+    "bom": false
+  },
+  "counts": {
+    "items": 20,
+    "inspectedImages": 44,
+    "full": 20,
+    "thumbs": 20,
+    "hero": 1,
+    "heroMobile": 1,
+    "og": 1,
+    "featured": 1
+  },
+  "dimensions": {
+    "hero": "2000x1125",
+    "heroMobile": "1200x675",
+    "og": "1200x630",
+    "featured": "1000x1500",
+    "fullMaxLongest": 1600,
+    "thumbMaxLongest": 720,
+    "fullDims": [
+      {
+        "w": 1308,
+        "h": 1600
+      },
+      {
+        "w": 1422,
+        "h": 925
+      },
+      {
+        "w": 1082,
+        "h": 1082
+      },
+      {
+        "w": 1600,
+        "h": 837
+      },
+      {
+        "w": 480,
+        "h": 701
+      },
+      {
+        "w": 1600,
+        "h": 642
+      },
+      {
+        "w": 1000,
+        "h": 1500
+      },
+      {
+        "w": 1198,
+        "h": 1599
+      },
+      {
+        "w": 1198,
+        "h": 1599
+      },
+      {
+        "w": 1600,
+        "h": 900
+      },
+      {
+        "w": 1083,
+        "h": 1600
+      },
+      {
+        "w": 1131,
+        "h": 1600
+      },
+      {
+        "w": 1600,
+        "h": 1338
+      },
+      {
+        "w": 1600,
+        "h": 1600
+      },
+      {
+        "w": 1150,
+        "h": 1600
+      },
+      {
+        "w": 1084,
+        "h": 1600
+      },
+      {
+        "w": 1600,
+        "h": 1143
+      },
+      {
+        "w": 1600,
+        "h": 1600
+      },
+      {
+        "w": 1104,
+        "h": 1600
+      },
+      {
+        "w": 905,
+        "h": 1105
+      }
+    ],
+    "thumbDims": [
+      {
+        "w": 589,
+        "h": 720
+      },
+      {
+        "w": 720,
+        "h": 468
+      },
+      {
+        "w": 720,
+        "h": 720
+      },
+      {
+        "w": 720,
+        "h": 377
+      },
+      {
+        "w": 480,
+        "h": 701
+      },
+      {
+        "w": 720,
+        "h": 289
+      },
+      {
+        "w": 480,
+        "h": 720
+      },
+      {
+        "w": 539,
+        "h": 720
+      },
+      {
+        "w": 539,
+        "h": 720
+      },
+      {
+        "w": 720,
+        "h": 405
+      },
+      {
+        "w": 487,
+        "h": 720
+      },
+      {
+        "w": 509,
+        "h": 720
+      },
+      {
+        "w": 720,
+        "h": 602
+      },
+      {
+        "w": 720,
+        "h": 720
+      },
+      {
+        "w": 518,
+        "h": 720
+      },
+      {
+        "w": 488,
+        "h": 720
+      },
+      {
+        "w": 720,
+        "h": 514
+      },
+      {
+        "w": 720,
+        "h": 720
+      },
+      {
+        "w": 497,
+        "h": 720
+      },
+      {
+        "w": 590,
+        "h": 720
+      }
+    ]
+  },
+  "totals": {
+    "fullBytes": 5080334,
+    "thumbBytes": 1387913,
+    "fullPlusThumbBytes": 6468247,
+    "allOutputBytes": 7103315,
+    "fullMB": 4.84,
+    "thumbMB": 1.32,
+    "fullPlusThumbMB": 6.17,
+    "allOutputMB": 6.77
+  },
+  "budgets": {
+    "fullBytes": 900000,
+    "thumbBytes": 250000
+  },
+  "images": [
+    {
+      "rel": "assets/images/hero.jpg",
+      "role": "hero",
+      "exists": true,
+      "bytes": 211543,
+      "width": 2000,
+      "height": 1125,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/hero-mobile.jpg",
+      "role": "hero-mobile",
+      "exists": true,
+      "bytes": 113599,
+      "width": 1200,
+      "height": 675,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/og.jpg",
+      "role": "og",
+      "exists": true,
+      "bytes": 114048,
+      "width": 1200,
+      "height": 630,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/featured-skin.jpg",
+      "role": "featured",
+      "exists": true,
+      "bytes": 195878,
+      "width": 1000,
+      "height": 1500,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/full/official-base.jpg",
+      "role": "full:official-base",
+      "exists": true,
+      "bytes": 308272,
+      "width": 1308,
+      "height": 1600,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/thumbs/official-base.jpg",
+      "role": "thumb:official-base",
+      "exists": true,
+      "bytes": 72891,
+      "width": 589,
+      "height": 720,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/full/official-rigging.jpg",
+      "role": "full:official-rigging",
+      "exists": true,
+      "bytes": 247560,
+      "width": 1422,
+      "height": 925,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/thumbs/official-rigging.jpg",
+      "role": "thumb:official-rigging",
+      "exists": true,
+      "bytes": 73742,
+      "width": 720,
+      "height": 468,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/full/official-debut-square.jpg",
+      "role": "full:official-debut-square",
+      "exists": true,
+      "bytes": 298578,
+      "width": 1082,
+      "height": 1082,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/thumbs/official-debut-square.jpg",
+      "role": "thumb:official-debut-square",
+      "exists": true,
+      "bytes": 123124,
+      "width": 720,
+      "height": 720,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/full/official-keyvisual.jpg",
+      "role": "full:official-keyvisual",
+      "exists": true,
+      "bytes": 284563,
+      "width": 1600,
+      "height": 837,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/thumbs/official-keyvisual.jpg",
+      "role": "thumb:official-keyvisual",
+      "exists": true,
+      "bytes": 62687,
+      "width": 720,
+      "height": 377,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/full/official-expressions.jpg",
+      "role": "full:official-expressions",
+      "exists": true,
+      "bytes": 99527,
+      "width": 480,
+      "height": 701,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/thumbs/official-expressions.jpg",
+      "role": "thumb:official-expressions",
+      "exists": true,
+      "bytes": 83061,
+      "width": 480,
+      "height": 701,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/full/official-concept.jpg",
+      "role": "full:official-concept",
+      "exists": true,
+      "bytes": 129189,
+      "width": 1600,
+      "height": 642,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/thumbs/official-concept.jpg",
+      "role": "thumb:official-concept",
+      "exists": true,
+      "bytes": 30328,
+      "width": 720,
+      "height": 289,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/full/skin-forgiven.jpg",
+      "role": "full:skin-forgiven",
+      "exists": true,
+      "bytes": 244924,
+      "width": 1000,
+      "height": 1500,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/thumbs/skin-forgiven.jpg",
+      "role": "thumb:skin-forgiven",
+      "exists": true,
+      "bytes": 66774,
+      "width": 480,
+      "height": 720,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/full/skin-promo-one.jpg",
+      "role": "full:skin-promo-one",
+      "exists": true,
+      "bytes": 288497,
+      "width": 1198,
+      "height": 1599,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/thumbs/skin-promo-one.jpg",
+      "role": "thumb:skin-promo-one",
+      "exists": true,
+      "bytes": 62131,
+      "width": 539,
+      "height": 720,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/full/skin-promo-two.jpg",
+      "role": "full:skin-promo-two",
+      "exists": true,
+      "bytes": 226575,
+      "width": 1198,
+      "height": 1599,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/thumbs/skin-promo-two.jpg",
+      "role": "thumb:skin-promo-two",
+      "exists": true,
+      "bytes": 45749,
+      "width": 539,
+      "height": 720,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/full/apostle-at-rest.jpg",
+      "role": "full:apostle-at-rest",
+      "exists": true,
+      "bytes": 195448,
+      "width": 1600,
+      "height": 900,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/thumbs/apostle-at-rest.jpg",
+      "role": "thumb:apostle-at-rest",
+      "exists": true,
+      "bytes": 48103,
+      "width": 720,
+      "height": 405,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/full/prayer-before-dust.jpg",
+      "role": "full:prayer-before-dust",
+      "exists": true,
+      "bytes": 234579,
+      "width": 1083,
+      "height": 1600,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/thumbs/prayer-before-dust.jpg",
+      "role": "thumb:prayer-before-dust",
+      "exists": true,
+      "bytes": 57649,
+      "width": 487,
+      "height": 720,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/full/not-yet-worthy.jpg",
+      "role": "full:not-yet-worthy",
+      "exists": true,
+      "bytes": 306446,
+      "width": 1131,
+      "height": 1600,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/thumbs/not-yet-worthy.jpg",
+      "role": "thumb:not-yet-worthy",
+      "exists": true,
+      "bytes": 73421,
+      "width": 509,
+      "height": 720,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/full/spilled-light.jpg",
+      "role": "full:spilled-light",
+      "exists": true,
+      "bytes": 217353,
+      "width": 1600,
+      "height": 1338,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/thumbs/spilled-light.jpg",
+      "role": "thumb:spilled-light",
+      "exists": true,
+      "bytes": 56225,
+      "width": 720,
+      "height": 602,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/full/bucket-of-sorrows.jpg",
+      "role": "full:bucket-of-sorrows",
+      "exists": true,
+      "bytes": 376759,
+      "width": 1600,
+      "height": 1600,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/thumbs/bucket-of-sorrows.jpg",
+      "role": "thumb:bucket-of-sorrows",
+      "exists": true,
+      "bytes": 90772,
+      "width": 720,
+      "height": 720,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/full/commanders-hands.jpg",
+      "role": "full:commanders-hands",
+      "exists": true,
+      "bytes": 205074,
+      "width": 1150,
+      "height": 1600,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/thumbs/commanders-hands.jpg",
+      "role": "thumb:commanders-hands",
+      "exists": true,
+      "bytes": 58213,
+      "width": 518,
+      "height": 720,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/full/sisters-in-repose.jpg",
+      "role": "full:sisters-in-repose",
+      "exists": true,
+      "bytes": 212598,
+      "width": 1084,
+      "height": 1600,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/thumbs/sisters-in-repose.jpg",
+      "role": "thumb:sisters-in-repose",
+      "exists": true,
+      "bytes": 48718,
+      "width": 488,
+      "height": 720,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/full/beneath-cloudless-sky.jpg",
+      "role": "full:beneath-cloudless-sky",
+      "exists": true,
+      "bytes": 357152,
+      "width": 1600,
+      "height": 1143,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/thumbs/beneath-cloudless-sky.jpg",
+      "role": "thumb:beneath-cloudless-sky",
+      "exists": true,
+      "bytes": 83149,
+      "width": 720,
+      "height": 514,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/full/golden-hour-spun.jpg",
+      "role": "full:golden-hour-spun",
+      "exists": true,
+      "bytes": 410473,
+      "width": 1600,
+      "height": 1600,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/thumbs/golden-hour-spun.jpg",
+      "role": "thumb:golden-hour-spun",
+      "exists": true,
+      "bytes": 111766,
+      "width": 720,
+      "height": 720,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/full/commanders-table.jpg",
+      "role": "full:commanders-table",
+      "exists": true,
+      "bytes": 298522,
+      "width": 1104,
+      "height": 1600,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/thumbs/commanders-table.jpg",
+      "role": "thumb:commanders-table",
+      "exists": true,
+      "bytes": 76545,
+      "width": 497,
+      "height": 720,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/full/earnest-offering.jpg",
+      "role": "full:earnest-offering",
+      "exists": true,
+      "bytes": 138245,
+      "width": 905,
+      "height": 1105,
+      "icc": false
+    },
+    {
+      "rel": "assets/images/thumbs/earnest-offering.jpg",
+      "role": "thumb:earnest-offering",
+      "exists": true,
+      "bytes": 62865,
+      "width": 590,
+      "height": 720,
+      "icc": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+const fs = require('node:fs');
+const s = fs.readFileSync('D:/deepseek/flandre/index.html', 'utf8');
+const i = s.indexOf('data-slug="official-base"');
+console.log(s.slice(i - 40, i + 1300));
+console.log('---checks---');
+console.log('curly quotes', s.includes('\u201cMNF Flandre'));
+console.log('NAMYO', s.includes('NAMYO'));
+console.log('NAM YO', s.includes('NAM YO'));
+console.log('old casing', s.includes('If Love Is a Sin'));
+console.log('cards', (s.match(/class="art-card"/g) || []).length);
+console.log('credits', (s.match(/class="credits__item"/g) || []).length);
+console.log('marker left', s.includes('<!-- GALLERY_CARDS -->'));
+console.log('size', s.length);

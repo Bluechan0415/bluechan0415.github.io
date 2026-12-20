@@ -1,0 +1,555 @@
+{
+    "generator":  "research/process-images.ps1",
+    "generatedAt":  "2026-12-20T18:46:41+08:00",
+    "plan":  "research/asset-plan.json",
+    "rawCount":  21,
+    "usedRawCount":  20,
+    "unusedRaws":  [
+                       "official-base-bili.jpg"
+                   ],
+    "outputCount":  44,
+    "budgetBytes":  {
+                        "full":  900000,
+                        "thumb":  250000
+                    },
+    "totals":  {
+                   "fullBytes":  5080334,
+                   "thumbBytes":  1387913,
+                   "fullPlusThumbBytes":  6468247,
+                   "heroBytes":  211543,
+                   "mobileBytes":  113599,
+                   "ogBytes":  114048,
+                   "featuredBytes":  195878,
+                   "allOutputBytes":  7103315
+               },
+    "hero":  {
+                 "source":  "fan-yu_hydra.jpg",
+                 "rawWidth":  4096,
+                 "rawHeight":  2304,
+                 "hero":  {
+                              "path":  "assets/images/hero.jpg",
+                              "width":  2000,
+                              "height":  1125,
+                              "bytes":  211543,
+                              "quality":  78,
+                              "adjusted":  false
+                          },
+                 "mobile":  {
+                                "path":  "assets/images/hero-mobile.jpg",
+                                "width":  1200,
+                                "height":  675,
+                                "bytes":  113599,
+                                "quality":  82,
+                                "adjusted":  false
+                            },
+                 "og":  {
+                            "path":  "assets/images/og.jpg",
+                            "width":  1200,
+                            "height":  630,
+                            "bytes":  114048,
+                            "quality":  84,
+                            "adjusted":  false,
+                            "crop":  {
+                                         "x":  0,
+                                         "y":  37,
+                                         "width":  2000,
+                                         "height":  1050,
+                                         "sourceWidth":  2000,
+                                         "sourceHeight":  1125
+                                     }
+                        }
+             },
+    "featured":  {
+                     "source":  "official-skin-bili.jpg",
+                     "rawWidth":  1000,
+                     "rawHeight":  1500,
+                     "path":  "assets/images/featured-skin.jpg",
+                     "width":  1000,
+                     "height":  1500,
+                     "bytes":  195878,
+                     "quality":  78,
+                     "adjusted":  false
+                 },
+    "items":  [
+                  {
+                      "slug":  "official-base",
+                      "raw":  "official-base-hi.jpg",
+                      "rawWidth":  3346,
+                      "rawHeight":  4093,
+                      "full":  {
+                                   "path":  "assets/images/full/official-base.jpg",
+                                   "width":  1308,
+                                   "height":  1600,
+                                   "bytes":  308272,
+                                   "quality":  86,
+                                   "adjusted":  false,
+                                   "budgetOk":  true
+                               },
+                      "thumb":  {
+                                    "path":  "assets/images/thumbs/official-base.jpg",
+                                    "width":  589,
+                                    "height":  720,
+                                    "bytes":  72891,
+                                    "quality":  80,
+                                    "adjusted":  false,
+                                    "budgetOk":  true
+                                }
+                  },
+                  {
+                      "slug":  "official-rigging",
+                      "raw":  "official-rigging.jpg",
+                      "rawWidth":  1422,
+                      "rawHeight":  925,
+                      "full":  {
+                                   "path":  "assets/images/full/official-rigging.jpg",
+                                   "width":  1422,
+                                   "height":  925,
+                                   "bytes":  247560,
+                                   "quality":  86,
+                                   "adjusted":  false,
+                                   "budgetOk":  true
+                               },
+                      "thumb":  {
+                                    "path":  "assets/images/thumbs/official-rigging.jpg",
+                                    "width":  720,
+                                    "height":  468,
+                                    "bytes":  73742,
+                                    "quality":  80,
+                                    "adjusted":  false,
+                                    "budgetOk":  true
+                                }
+                  },
+                  {
+                      "slug":  "official-debut-square",
+                      "raw":  "official-debut-square.jpg",
+                      "rawWidth":  1082,
+                      "rawHeight":  1082,
+                      "full":  {
+                                   "path":  "assets/images/full/official-debut-square.jpg",
+                                   "width":  1082,
+                                   "height":  1082,
+                                   "bytes":  298578,
+                                   "quality":  86,
+                                   "adjusted":  false,
+                                   "budgetOk":  true
+                               },
+                      "thumb":  {
+                                    "path":  "assets/images/thumbs/official-debut-square.jpg",
+                                    "width":  720,
+                                    "height":  720,
+                                    "bytes":  123124,
+                                    "quality":  80,
+                                    "adjusted":  false,
+                                    "budgetOk":  true
+                                }
+                  },
+                  {
+                      "slug":  "official-keyvisual",
+                      "raw":  "official-keyvisual.jpg",
+                      "rawWidth":  2500,
+                      "rawHeight":  1308,
+                      "full":  {
+                                   "path":  "assets/images/full/official-keyvisual.jpg",
+                                   "width":  1600,
+                                   "height":  837,
+                                   "bytes":  284563,
+                                   "quality":  86,
+                                   "adjusted":  false,
+                                   "budgetOk":  true
+                               },
+                      "thumb":  {
+                                    "path":  "assets/images/thumbs/official-keyvisual.jpg",
+                                    "width":  720,
+                                    "height":  377,
+                                    "bytes":  62687,
+                                    "quality":  80,
+                                    "adjusted":  false,
+                                    "budgetOk":  true
+                                }
+                  },
+                  {
+                      "slug":  "official-expressions",
+                      "raw":  "official-expressions.png",
+                      "rawWidth":  480,
+                      "rawHeight":  701,
+                      "full":  {
+                                   "path":  "assets/images/full/official-expressions.jpg",
+                                   "width":  480,
+                                   "height":  701,
+                                   "bytes":  99527,
+                                   "quality":  86,
+                                   "adjusted":  false,
+                                   "budgetOk":  true
+                               },
+                      "thumb":  {
+                                    "path":  "assets/images/thumbs/official-expressions.jpg",
+                                    "width":  480,
+                                    "height":  701,
+                                    "bytes":  83061,
+                                    "quality":  80,
+                                    "adjusted":  false,
+                                    "budgetOk":  true
+                                }
+                  },
+                  {
+                      "slug":  "official-concept",
+                      "raw":  "official-namyo-concept.jpg",
+                      "rawWidth":  3686,
+                      "rawHeight":  1478,
+                      "full":  {
+                                   "path":  "assets/images/full/official-concept.jpg",
+                                   "width":  1600,
+                                   "height":  642,
+                                   "bytes":  129189,
+                                   "quality":  86,
+                                   "adjusted":  false,
+                                   "budgetOk":  true
+                               },
+                      "thumb":  {
+                                    "path":  "assets/images/thumbs/official-concept.jpg",
+                                    "width":  720,
+                                    "height":  289,
+                                    "bytes":  30328,
+                                    "quality":  80,
+                                    "adjusted":  false,
+                                    "budgetOk":  true
+                                }
+                  },
+                  {
+                      "slug":  "skin-forgiven",
+                      "raw":  "official-skin-bili.jpg",
+                      "rawWidth":  1000,
+                      "rawHeight":  1500,
+                      "full":  {
+                                   "path":  "assets/images/full/skin-forgiven.jpg",
+                                   "width":  1000,
+                                   "height":  1500,
+                                   "bytes":  244924,
+                                   "quality":  86,
+                                   "adjusted":  false,
+                                   "budgetOk":  true
+                               },
+                      "thumb":  {
+                                    "path":  "assets/images/thumbs/skin-forgiven.jpg",
+                                    "width":  480,
+                                    "height":  720,
+                                    "bytes":  66774,
+                                    "quality":  80,
+                                    "adjusted":  false,
+                                    "budgetOk":  true
+                                }
+                  },
+                  {
+                      "slug":  "skin-promo-one",
+                      "raw":  "official-skin-1.jpg",
+                      "rawWidth":  1198,
+                      "rawHeight":  1599,
+                      "full":  {
+                                   "path":  "assets/images/full/skin-promo-one.jpg",
+                                   "width":  1198,
+                                   "height":  1599,
+                                   "bytes":  288497,
+                                   "quality":  86,
+                                   "adjusted":  false,
+                                   "budgetOk":  true
+                               },
+                      "thumb":  {
+                                    "path":  "assets/images/thumbs/skin-promo-one.jpg",
+                                    "width":  539,
+                                    "height":  720,
+                                    "bytes":  62131,
+                                    "quality":  80,
+                                    "adjusted":  false,
+                                    "budgetOk":  true
+                                }
+                  },
+                  {
+                      "slug":  "skin-promo-two",
+                      "raw":  "official-skin-2.jpg",
+                      "rawWidth":  1198,
+                      "rawHeight":  1599,
+                      "full":  {
+                                   "path":  "assets/images/full/skin-promo-two.jpg",
+                                   "width":  1198,
+                                   "height":  1599,
+                                   "bytes":  226575,
+                                   "quality":  86,
+                                   "adjusted":  false,
+                                   "budgetOk":  true
+                               },
+                      "thumb":  {
+                                    "path":  "assets/images/thumbs/skin-promo-two.jpg",
+                                    "width":  539,
+                                    "height":  720,
+                                    "bytes":  45749,
+                                    "quality":  80,
+                                    "adjusted":  false,
+                                    "budgetOk":  true
+                                }
+                  },
+                  {
+                      "slug":  "apostle-at-rest",
+                      "raw":  "fan-yu_hydra.jpg",
+                      "rawWidth":  4096,
+                      "rawHeight":  2304,
+                      "full":  {
+                                   "path":  "assets/images/full/apostle-at-rest.jpg",
+                                   "width":  1600,
+                                   "height":  900,
+                                   "bytes":  195448,
+                                   "quality":  86,
+                                   "adjusted":  false,
+                                   "budgetOk":  true
+                               },
+                      "thumb":  {
+                                    "path":  "assets/images/thumbs/apostle-at-rest.jpg",
+                                    "width":  720,
+                                    "height":  405,
+                                    "bytes":  48103,
+                                    "quality":  80,
+                                    "adjusted":  false,
+                                    "budgetOk":  true
+                                }
+                  },
+                  {
+                      "slug":  "prayer-before-dust",
+                      "raw":  "fan-nayqws.png",
+                      "rawWidth":  2894,
+                      "rawHeight":  4277,
+                      "full":  {
+                                   "path":  "assets/images/full/prayer-before-dust.jpg",
+                                   "width":  1083,
+                                   "height":  1600,
+                                   "bytes":  234579,
+                                   "quality":  86,
+                                   "adjusted":  false,
+                                   "budgetOk":  true
+                               },
+                      "thumb":  {
+                                    "path":  "assets/images/thumbs/prayer-before-dust.jpg",
+                                    "width":  487,
+                                    "height":  720,
+                                    "bytes":  57649,
+                                    "quality":  80,
+                                    "adjusted":  false,
+                                    "budgetOk":  true
+                                }
+                  },
+                  {
+                      "slug":  "not-yet-worthy",
+                      "raw":  "fan-tsuri_pi.jpg",
+                      "rawWidth":  3307,
+                      "rawHeight":  4677,
+                      "full":  {
+                                   "path":  "assets/images/full/not-yet-worthy.jpg",
+                                   "width":  1131,
+                                   "height":  1600,
+                                   "bytes":  306446,
+                                   "quality":  86,
+                                   "adjusted":  false,
+                                   "budgetOk":  true
+                               },
+                      "thumb":  {
+                                    "path":  "assets/images/thumbs/not-yet-worthy.jpg",
+                                    "width":  509,
+                                    "height":  720,
+                                    "bytes":  73421,
+                                    "quality":  80,
+                                    "adjusted":  false,
+                                    "budgetOk":  true
+                                }
+                  },
+                  {
+                      "slug":  "spilled-light",
+                      "raw":  "fan-lump_saury.png",
+                      "rawWidth":  5544,
+                      "rawHeight":  4635,
+                      "full":  {
+                                   "path":  "assets/images/full/spilled-light.jpg",
+                                   "width":  1600,
+                                   "height":  1338,
+                                   "bytes":  217353,
+                                   "quality":  86,
+                                   "adjusted":  false,
+                                   "budgetOk":  true
+                               },
+                      "thumb":  {
+                                    "path":  "assets/images/thumbs/spilled-light.jpg",
+                                    "width":  720,
+                                    "height":  602,
+                                    "bytes":  56225,
+                                    "quality":  80,
+                                    "adjusted":  false,
+                                    "budgetOk":  true
+                                }
+                  },
+                  {
+                      "slug":  "bucket-of-sorrows",
+                      "raw":  "fan-tokeitaku.jpg",
+                      "rawWidth":  2400,
+                      "rawHeight":  2400,
+                      "full":  {
+                                   "path":  "assets/images/full/bucket-of-sorrows.jpg",
+                                   "width":  1600,
+                                   "height":  1600,
+                                   "bytes":  376759,
+                                   "quality":  86,
+                                   "adjusted":  false,
+                                   "budgetOk":  true
+                               },
+                      "thumb":  {
+                                    "path":  "assets/images/thumbs/bucket-of-sorrows.jpg",
+                                    "width":  720,
+                                    "height":  720,
+                                    "bytes":  90772,
+                                    "quality":  80,
+                                    "adjusted":  false,
+                                    "budgetOk":  true
+                                }
+                  },
+                  {
+                      "slug":  "commanders-hands",
+                      "raw":  "fan-zzo.jpg",
+                      "rawWidth":  2944,
+                      "rawHeight":  4096,
+                      "full":  {
+                                   "path":  "assets/images/full/commanders-hands.jpg",
+                                   "width":  1150,
+                                   "height":  1600,
+                                   "bytes":  205074,
+                                   "quality":  86,
+                                   "adjusted":  false,
+                                   "budgetOk":  true
+                               },
+                      "thumb":  {
+                                    "path":  "assets/images/thumbs/commanders-hands.jpg",
+                                    "width":  518,
+                                    "height":  720,
+                                    "bytes":  58213,
+                                    "quality":  80,
+                                    "adjusted":  false,
+                                    "budgetOk":  true
+                                }
+                  },
+                  {
+                      "slug":  "sisters-in-repose",
+                      "raw":  "fan-shishiria.png",
+                      "rawWidth":  2100,
+                      "rawHeight":  3100,
+                      "full":  {
+                                   "path":  "assets/images/full/sisters-in-repose.jpg",
+                                   "width":  1084,
+                                   "height":  1600,
+                                   "bytes":  212598,
+                                   "quality":  86,
+                                   "adjusted":  false,
+                                   "budgetOk":  true
+                               },
+                      "thumb":  {
+                                    "path":  "assets/images/thumbs/sisters-in-repose.jpg",
+                                    "width":  488,
+                                    "height":  720,
+                                    "bytes":  48718,
+                                    "quality":  80,
+                                    "adjusted":  false,
+                                    "budgetOk":  true
+                                }
+                  },
+                  {
+                      "slug":  "beneath-cloudless-sky",
+                      "raw":  "fan-uguhei.jpg",
+                      "rawWidth":  4096,
+                      "rawHeight":  2926,
+                      "full":  {
+                                   "path":  "assets/images/full/beneath-cloudless-sky.jpg",
+                                   "width":  1600,
+                                   "height":  1143,
+                                   "bytes":  357152,
+                                   "quality":  86,
+                                   "adjusted":  false,
+                                   "budgetOk":  true
+                               },
+                      "thumb":  {
+                                    "path":  "assets/images/thumbs/beneath-cloudless-sky.jpg",
+                                    "width":  720,
+                                    "height":  514,
+                                    "bytes":  83149,
+                                    "quality":  80,
+                                    "adjusted":  false,
+                                    "budgetOk":  true
+                                }
+                  },
+                  {
+                      "slug":  "golden-hour-spun",
+                      "raw":  "fan-negiunko_sarada.png",
+                      "rawWidth":  2500,
+                      "rawHeight":  2500,
+                      "full":  {
+                                   "path":  "assets/images/full/golden-hour-spun.jpg",
+                                   "width":  1600,
+                                   "height":  1600,
+                                   "bytes":  410473,
+                                   "quality":  86,
+                                   "adjusted":  false,
+                                   "budgetOk":  true
+                               },
+                      "thumb":  {
+                                    "path":  "assets/images/thumbs/golden-hour-spun.jpg",
+                                    "width":  720,
+                                    "height":  720,
+                                    "bytes":  111766,
+                                    "quality":  80,
+                                    "adjusted":  false,
+                                    "budgetOk":  true
+                                }
+                  },
+                  {
+                      "slug":  "commanders-table",
+                      "raw":  "fan-winterfall.png",
+                      "rawWidth":  1380,
+                      "rawHeight":  2000,
+                      "full":  {
+                                   "path":  "assets/images/full/commanders-table.jpg",
+                                   "width":  1104,
+                                   "height":  1600,
+                                   "bytes":  298522,
+                                   "quality":  86,
+                                   "adjusted":  false,
+                                   "budgetOk":  true
+                               },
+                      "thumb":  {
+                                    "path":  "assets/images/thumbs/commanders-table.jpg",
+                                    "width":  497,
+                                    "height":  720,
+                                    "bytes":  76545,
+                                    "quality":  80,
+                                    "adjusted":  false,
+                                    "budgetOk":  true
+                                }
+                  },
+                  {
+                      "slug":  "earnest-offering",
+                      "raw":  "fan-busaikusu.jpg",
+                      "rawWidth":  905,
+                      "rawHeight":  1105,
+                      "full":  {
+                                   "path":  "assets/images/full/earnest-offering.jpg",
+                                   "width":  905,
+                                   "height":  1105,
+                                   "bytes":  138245,
+                                   "quality":  86,
+                                   "adjusted":  false,
+                                   "budgetOk":  true
+                               },
+                      "thumb":  {
+                                    "path":  "assets/images/thumbs/earnest-offering.jpg",
+                                    "width":  590,
+                                    "height":  720,
+                                    "bytes":  62865,
+                                    "quality":  80,
+                                    "adjusted":  false,
+                                    "budgetOk":  true
+                                }
+                  }
+              ]
+}

@@ -1,0 +1,693 @@
+{
+  "baseURL": "http://127.0.0.1:55636/",
+  "console": [
+    {
+      "page": "js-failure",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    }
+  ],
+  "pageErrors": [],
+  "failedRequests": [
+    {
+      "page": "js-failure",
+      "url": "http://127.0.0.1:55636/app.js",
+      "error": "net::ERR_FAILED"
+    }
+  ],
+  "badResponses": [],
+  "checks": {
+    "imagesAfterScroll": {
+      "total": 44,
+      "broken": [],
+      "noAlt": []
+    },
+    "anchors": {
+      "bad": []
+    },
+    "reveals": {
+      "total": 17,
+      "hidden": 0
+    },
+    "navActive": {
+      "activeCount": 1,
+      "activeLabel": [
+        "The Sanctuary"
+      ],
+      "ariaCurrent": [
+        "location"
+      ],
+      "progress": "scaleX(0.7919)",
+      "toTopVisible": true,
+      "scrollY": 8998,
+      "sanctuaryTop": 8878
+    },
+    "typography": {
+      "heroTitle": {
+        "fontFamily": "\"Cinzel Decorative\", Cinzel, \"Trajan Pro\", Georgia, serif",
+        "fontSize": "156.8px",
+        "fontWeight": "700",
+        "lineHeight": "134.848px",
+        "color": "rgb(240, 223, 178)"
+      },
+      "sectionTitle": {
+        "fontFamily": "\"Cormorant Garamond\", Cinzel, Georgia, \"Times New Roman\", serif",
+        "fontSize": "73.6px",
+        "fontWeight": "500",
+        "lineHeight": "75.072px",
+        "color": "rgb(244, 238, 225)"
+      },
+      "body": {
+        "fontFamily": "\"Cormorant Garamond\", Cinzel, Georgia, \"Times New Roman\", serif",
+        "fontSize": "19.44px",
+        "fontWeight": "400",
+        "lineHeight": "32.6592px",
+        "color": "rgba(244, 238, 225, 0.82)"
+      },
+      "nav": {
+        "fontFamily": "Manrope, \"Segoe UI\", system-ui, -apple-system, sans-serif",
+        "fontSize": "9.6px",
+        "fontWeight": "600",
+        "lineHeight": "16.32px",
+        "color": "rgba(244, 238, 225, 0.68)"
+      },
+      "kicker": {
+        "fontFamily": "Manrope, \"Segoe UI\", system-ui, -apple-system, sans-serif",
+        "fontSize": "9.92px",
+        "fontWeight": "600",
+        "lineHeight": "13.888px",
+        "color": "rgb(201, 164, 92)"
+      },
+      "button": {
+        "fontFamily": "Manrope, \"Segoe UI\", system-ui, -apple-system, sans-serif",
+        "fontSize": "10.08px",
+        "fontWeight": "700",
+        "lineHeight": "12.6px",
+        "color": "rgb(23, 18, 8)"
+      },
+      "artTitle": {
+        "fontFamily": "\"Cormorant Garamond\", Cinzel, Georgia, \"Times New Roman\", serif",
+        "fontSize": "19.84px",
+        "fontWeight": "500",
+        "lineHeight": "24.8px",
+        "color": "rgb(21, 18, 13)"
+      },
+      "artArtist": {
+        "fontFamily": "Manrope, \"Segoe UI\", system-ui, -apple-system, sans-serif",
+        "fontSize": "8.32px",
+        "fontWeight": "600",
+        "lineHeight": "12.48px",
+        "color": "rgba(21, 18, 13, 0.68)"
+      },
+      "footerLegal": {
+        "fontFamily": "Manrope, \"Segoe UI\", system-ui, -apple-system, sans-serif",
+        "fontSize": "10.24px",
+        "fontWeight": "400",
+        "lineHeight": "18.944px",
+        "color": "rgba(244, 238, 225, 0.56)"
+      }
+    },
+    "overflow": {
+      "docWidth": 1430,
+      "winWidth": 1440,
+      "offenders": []
+    },
+    "galleryFilters": {
+      "filterCounts": {
+        "all": 20,
+        "official": 6,
+        "skin": 3,
+        "fanart": 11
+      },
+      "fanartVisible": 11,
+      "officialVisible": 6,
+      "allVisible": 20
+    },
+    "lightboxOpen": {
+      "hidden": false,
+      "title": "MNF Flandre — Default",
+      "count": "01 / 20",
+      "imgLoaded": true,
+      "bodyLocked": true,
+      "focused": "lightbox-close",
+      "stripCount": 20,
+      "ariaModal": "true",
+      "role": "dialog",
+      "announcer": "Artwork 1 of 20: MNF Flandre — Default, by NAMYO.",
+      "sourceVisible": true,
+      "postVisible": false
+    },
+    "lightboxNav": {
+      "afterRight": {
+        "title": "The Apostle's Rigging",
+        "count": "02 / 20",
+        "announcer": "Artwork 2 of 20: The Apostle's Rigging, by NAMYO.",
+        "imgLoaded": true
+      },
+      "afterEnd": {
+        "title": "An Earnest Offering",
+        "count": "20 / 20"
+      },
+      "afterHome": {
+        "title": "MNF Flandre — Default",
+        "count": "01 / 20"
+      },
+      "afterEscape": {
+        "hidden": true,
+        "bodyLocked": false,
+        "focusedClass": "art-card__btn",
+        "focusRestoredToCard": true
+      }
+    },
+    "lightboxFiltered": {
+      "count": "01 / 11",
+      "stripCount": 11,
+      "title": "The Apostle at Rest",
+      "postVisible": true,
+      "sourceVisible": true
+    },
+    "altar": {
+      "afterOne": {
+        "count": "1",
+        "status": "One candle is lit. May its light find her.",
+        "pressed": "true",
+        "isLit": true
+      },
+      "afterNext": "2",
+      "afterFull": {
+        "count": "12",
+        "status": "The altar is full of light. Twelve small prayers, all for her.",
+        "full": true,
+        "nextDisabled": true,
+        "stored": "[0,1,2,3,4,5,6,7,8,9,10,11]"
+      },
+      "afterReset": {
+        "count": "0",
+        "status": "The altar is dark. Light the first candle.",
+        "stored": "[]"
+      }
+    },
+    "sound": {
+      "audioAvailable": true,
+      "soundOn": {
+        "pressed": "true",
+        "cls": "icon-button sound-toggle is-on",
+        "label": "Silence",
+        "labelAria": "Hymn on. Silence ambient hymn."
+      },
+      "soundOff": {
+        "pressed": "false",
+        "label": "Hymn"
+      }
+    },
+    "colors": [
+      {
+        "sel": ".section-lede",
+        "color": "rgba(244, 238, 225, 0.68)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "20.88px"
+      },
+      {
+        "sel": ".section-lede--ink",
+        "color": "rgba(21, 18, 13, 0.68)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "20.88px"
+      },
+      {
+        "sel": ".art-card__artist",
+        "color": "rgba(21, 18, 13, 0.68)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "8.32px"
+      },
+      {
+        "sel": ".gallery-credit",
+        "color": "rgba(21, 18, 13, 0.68)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "9.92px"
+      },
+      {
+        "sel": ".footer__legal p",
+        "color": "rgba(244, 238, 225, 0.56)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "10.24px"
+      },
+      {
+        "sel": ".footer__bottom",
+        "color": "rgba(244, 238, 225, 0.55)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "8.8px"
+      },
+      {
+        "sel": ".sources__desc",
+        "color": "rgba(244, 238, 225, 0.6)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "10.56px"
+      },
+      {
+        "sel": ".vow__source",
+        "color": "rgba(244, 238, 225, 0.58)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "8.16px"
+      },
+      {
+        "sel": ".lightbox__hint",
+        "color": "rgba(244, 238, 225, 0.5)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "8.32px"
+      },
+      {
+        "sel": ".facts__note",
+        "color": "rgba(244, 238, 225, 0.58)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "8.48px"
+      },
+      {
+        "sel": ".tenets p",
+        "color": "rgba(244, 238, 225, 0.66)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "11.2px"
+      }
+    ],
+    "contrast": [
+      {
+        "label": "section lede (dark)",
+        "sel": ".section-lede",
+        "ratio": 8.04,
+        "passAA": true,
+        "fontSize": "20.88px",
+        "color": "rgba(244, 238, 225, 0.68)"
+      },
+      {
+        "label": "section lede (paper)",
+        "sel": ".section-lede--ink",
+        "ratio": 5.87,
+        "passAA": true,
+        "fontSize": "20.88px",
+        "color": "rgba(21, 18, 13, 0.68)"
+      },
+      {
+        "label": "gallery artist",
+        "sel": ".art-card__artist",
+        "ratio": 6.3,
+        "passAA": true,
+        "fontSize": "8.32px",
+        "color": "rgba(21, 18, 13, 0.68)"
+      },
+      {
+        "label": "gallery credit",
+        "sel": ".gallery-credit",
+        "ratio": 5.99,
+        "passAA": true,
+        "fontSize": "9.92px",
+        "color": "rgba(21, 18, 13, 0.68)"
+      },
+      {
+        "label": "gallery bar note",
+        "sel": ".gallery-bar__note",
+        "ratio": 5.6,
+        "passAA": true,
+        "fontSize": "9.28px",
+        "color": "rgba(21, 18, 13, 0.66)"
+      },
+      {
+        "label": "gallery index/category",
+        "sel": ".art-card__meta",
+        "ratio": 8.19,
+        "passAA": true,
+        "fontSize": "8px",
+        "color": "rgb(94, 71, 32)"
+      },
+      {
+        "label": "gallery category",
+        "sel": ".art-card__cat",
+        "ratio": 4.78,
+        "passAA": true,
+        "fontSize": "8px",
+        "color": "rgba(21, 18, 13, 0.6)"
+      },
+      {
+        "label": "footer legal",
+        "sel": ".footer__legal p",
+        "ratio": 5.73,
+        "passAA": true,
+        "fontSize": "10.24px",
+        "color": "rgba(244, 238, 225, 0.56)"
+      },
+      {
+        "label": "footer bottom",
+        "sel": ".footer__bottom",
+        "ratio": 5.55,
+        "passAA": true,
+        "fontSize": "8.8px",
+        "color": "rgba(244, 238, 225, 0.55)"
+      },
+      {
+        "label": "sources description",
+        "sel": ".sources__desc",
+        "ratio": 6.44,
+        "passAA": true,
+        "fontSize": "10.56px",
+        "color": "rgba(244, 238, 225, 0.6)"
+      },
+      {
+        "label": "vow source note",
+        "sel": ".vow__source",
+        "ratio": 6.08,
+        "passAA": true,
+        "fontSize": "8.16px",
+        "color": "rgba(244, 238, 225, 0.58)"
+      },
+      {
+        "label": "lightbox hint",
+        "sel": ".lightbox__hint",
+        "ratio": 4.72,
+        "passAA": true,
+        "fontSize": "8.32px",
+        "color": "rgba(244, 238, 225, 0.5)"
+      },
+      {
+        "label": "facts note",
+        "sel": ".facts__note",
+        "ratio": 6.08,
+        "passAA": true,
+        "fontSize": "8.48px",
+        "color": "rgba(244, 238, 225, 0.58)"
+      },
+      {
+        "label": "tenets body",
+        "sel": ".tenets p",
+        "ratio": 7.63,
+        "passAA": true,
+        "fontSize": "11.2px",
+        "color": "rgba(244, 238, 225, 0.66)"
+      },
+      {
+        "label": "footer nav",
+        "sel": ".footer__nav a",
+        "ratio": 7.27,
+        "passAA": true,
+        "fontSize": "9.12px",
+        "color": "rgba(244, 238, 225, 0.64)"
+      },
+      {
+        "label": "footer colophon",
+        "sel": ".footer__colophon",
+        "ratio": 4.73,
+        "passAA": true,
+        "fontSize": "9.6px",
+        "color": "rgba(244, 238, 225, 0.5)"
+      },
+      {
+        "label": "brand subtitle",
+        "sel": ".brand__sub",
+        "ratio": 6.84,
+        "passAA": true,
+        "fontSize": "7.52px",
+        "color": "rgba(244, 238, 225, 0.62)"
+      },
+      {
+        "label": "timeline body",
+        "sel": ".timeline__body p",
+        "ratio": 7.62,
+        "passAA": true,
+        "fontSize": "12.8px",
+        "color": "rgba(244, 238, 225, 0.66)"
+      },
+      {
+        "label": "noscript note",
+        "sel": ".noscript-note",
+        "missing": true
+      }
+    ],
+    "mobileOverflow": {
+      "docWidth": 390,
+      "winWidth": 390,
+      "offenders": []
+    },
+    "mobileMenu": {
+      "menuOpen": {
+        "hidden": false,
+        "open": true,
+        "expanded": "true",
+        "focused": "IThe Apostle",
+        "bodyLocked": true,
+        "menuHeight": 844,
+        "viewportHeight": 844
+      },
+      "menuClosed": {
+        "hidden": true,
+        "expanded": "false",
+        "bodyLocked": false,
+        "focused": "menu-toggle"
+      }
+    },
+    "mobileLightbox": {
+      "hidden": false,
+      "stage": {
+        "x": 10,
+        "y": 10,
+        "width": 369,
+        "height": 823
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "imgLoaded": true,
+      "captionHeight": 162
+    },
+    "smallLightbox": {
+      "hidden": false,
+      "stage": {
+        "x": 10,
+        "y": 10,
+        "width": 299,
+        "height": 699
+      },
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "imgLoaded": true
+    },
+    "reducedMotion": {
+      "altarReducedVisible": true,
+      "altarReducedText": "Reduced motion is on: the flames hold still, and the light remains.",
+      "revealsHidden": 0,
+      "motes": 0,
+      "heroMediaTransform": "none",
+      "marqueeAnimation": "none"
+    },
+    "jsFailure": {
+      "htmlClass": "no-js",
+      "hasNoJsClass": true,
+      "hasJsClass": false,
+      "revealOpacity": "1",
+      "galleryVisible": 20,
+      "filtersDisplay": "none",
+      "galleryBarDisplay": "none",
+      "primaryNavDisplay": "flex",
+      "menuToggleDisplay": "none",
+      "staticCandleDisplay": "block",
+      "altarCandlesDisplay": "none",
+      "headerPosition": "relative",
+      "scrollWidth": 390,
+      "clientWidth": 390
+    },
+    "noJs": {
+      "galleryCards": 20,
+      "visibleCards": 20,
+      "credits": 20,
+      "primaryNavVisible": true,
+      "filtersVisible": false,
+      "galleryBarVisible": false,
+      "staticCandleVisible": true,
+      "altarCandlesVisible": false,
+      "menuToggleVisible": false,
+      "classes": "no-js"
+    },
+    "fileUrl": {
+      "title": "FLANDRE — Sanctuaire de l'Apôtre | An Azur Lane Fan Shrine",
+      "cards": 20,
+      "creditItems": 20,
+      "fonts": [
+        {
+          "family": "Cinzel Decorative",
+          "weight": "400",
+          "style": "normal",
+          "status": "unloaded"
+        },
+        {
+          "family": "Cinzel Decorative",
+          "weight": "700",
+          "style": "normal",
+          "status": "loaded"
+        },
+        {
+          "family": "Cinzel",
+          "weight": "600 700",
+          "style": "normal",
+          "status": "loaded"
+        },
+        {
+          "family": "Cormorant Garamond",
+          "weight": "400 700",
+          "style": "normal",
+          "status": "loaded"
+        },
+        {
+          "family": "Cormorant Garamond",
+          "weight": "400 500",
+          "style": "italic",
+          "status": "loaded"
+        },
+        {
+          "family": "Manrope",
+          "weight": "400 700",
+          "style": "normal",
+          "status": "loaded"
+        },
+        {
+          "family": "Pinyon Script",
+          "weight": "400",
+          "style": "normal",
+          "status": "loaded"
+        }
+      ],
+      "brokenImages": [],
+      "bodyBg": "rgb(7, 8, 10)",
+      "stylesLoaded": "relative"
+    },
+    "fileLightbox": {
+      "hidden": false,
+      "imgLoaded": true
+    },
+    "fileAltar": {
+      "count": "1",
+      "stored": "[0]"
+    }
+  },
+  "metrics": {
+    "desktop": {
+      "title": "FLANDRE — Sanctuaire de l'Apôtre | An Azur Lane Fan Shrine",
+      "description": "A fan-made shrine to Flandre, the Vichya Dominion's little apostle: a curated art gallery, her story, her words, and a candlelit altar.",
+      "scrollWidth": 1430,
+      "clientWidth": 1440,
+      "scrollHeight": 12261,
+      "heroTitle": {
+        "x": 48,
+        "y": 313,
+        "width": 900,
+        "height": 135
+      },
+      "heroContent": {
+        "x": 48,
+        "y": 265,
+        "width": 900,
+        "height": 467
+      },
+      "heroImage": {
+        "x": -68,
+        "y": -102,
+        "width": 1566,
+        "height": 1104
+      },
+      "galleryGrid": {
+        "x": 95,
+        "y": 3289,
+        "width": 1240,
+        "height": 3817
+      },
+      "headerHeight": 85,
+      "fontChecks": {
+        "cinzelDecorative": true,
+        "cormorant": true,
+        "manrope": true,
+        "pinyon": true
+      },
+      "cardCount": 20,
+      "creditCount": 20,
+      "h1Count": 1,
+      "h2Count": 6,
+      "h3Count": 9,
+      "imgCount": 44,
+      "heroCover": {
+        "covers": true,
+        "hero": {
+          "top": 0,
+          "bottom": 900,
+          "height": 900
+        },
+        "img": {
+          "top": -102,
+          "bottom": 1002,
+          "height": 1104
+        }
+      },
+      "lang": "en",
+      "mainCount": 1,
+      "lightboxRole": "dialog",
+      "lightboxModal": "true",
+      "externalLinksMissingRel": 0
+    },
+    "mobile": {
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "scrollHeight": 19946,
+      "heroTitle": {
+        "x": 20,
+        "y": 262,
+        "width": 350,
+        "height": 52
+      },
+      "heroContent": {
+        "x": 20,
+        "y": 196,
+        "width": 350,
+        "height": 436
+      },
+      "heroImg": {
+        "x": -18,
+        "y": -95,
+        "width": 427,
+        "height": 1034
+      },
+      "menuToggle": {
+        "x": 328,
+        "y": 14,
+        "width": 42,
+        "height": 38
+      },
+      "primaryNavDisplay": "none"
+    },
+    "tablet": {
+      "scrollWidth": 824,
+      "clientWidth": 834,
+      "primaryNavDisplay": "none",
+      "menuToggleDisplay": "flex",
+      "galleryColumns": "2",
+      "altarColumns": 4
+    },
+    "small320": {
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "heroTitle": {
+        "x": 20,
+        "width": 280,
+        "height": 34,
+        "scrollWidth": 280,
+        "clientWidth": 280
+      },
+      "heroTitleFits": true,
+      "heroContent": {
+        "x": 20,
+        "width": 280
+      },
+      "heroCover": true,
+      "menuToggle": {
+        "x": 258,
+        "width": 42
+      }
+    }
+  }
+}

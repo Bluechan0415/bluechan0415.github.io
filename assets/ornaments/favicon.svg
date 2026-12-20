@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="fv-title fv-desc">
+  <title id="fv-title">Flandre shrine favicon</title>
+  <desc id="fv-desc">A simplified shrine emblem on a dark circular field: a gold winged F-cross inside a halo, with a gold rim and a small star finial. Designed to stay readable at 16 to 32 pixels.</desc>
+  <defs>
+    <radialGradient id="fv-ink" cx="48%" cy="42%" r="68%">
+      <stop offset="0" stop-color="#24201a"/>
+      <stop offset="0.62" stop-color="#0d0d10"/>
+      <stop offset="1" stop-color="#050608"/>
+    </radialGradient>
+    <linearGradient id="fv-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff2cf"/>
+      <stop offset="0.36" stop-color="#e9ce8d"/>
+      <stop offset="0.7" stop-color="#c9a45c"/>
+      <stop offset="1" stop-color="#a98642"/>
+    </linearGradient>
+    <linearGradient id="fv-wing-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9bc7b"/>
+      <stop offset="0.42" stop-color="#b08c4a"/>
+      <stop offset="0.78" stop-color="#886837"/>
+      <stop offset="1" stop-color="#6d5026"/>
+    </linearGradient>
+
+    <g id="fv-wing" transform="translate(64 68) scale(0.18) translate(-292 -326)">
+      <path d="M296 320 C252 292 206 258 162 212 C128 176 100 148 64 126 C58 122 54 128 58 136 C80 180 106 222 138 254 C120 254 104 250 92 242 C86 238 82 242 86 250 C104 288 132 318 170 336 C154 337 142 334 132 328 C126 324 122 330 126 336 C148 364 182 380 218 386 C244 390 270 384 296 370 Z" fill="url(#fv-wing-gold)" stroke="#f7eccb" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M284 328 C246 308 210 284 174 262 C148 246 122 238 98 238" fill="none" stroke="#49361b" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+      <path d="M288 342 C250 332 214 324 184 318 C164 314 146 322 134 327" fill="none" stroke="#49361b" stroke-width="9" stroke-linecap="round" opacity="0.82"/>
+      <path d="M282 322 C246 294 206 258 164 214 C136 184 110 158 80 134" fill="none" stroke="#fff3d0" stroke-width="8" stroke-linecap="round" opacity="0.62"/>
+    </g>
+  </defs>
+
+  <!-- dark circular field with gold rim -->
+  <circle cx="64" cy="64" r="60" fill="url(#fv-ink)" stroke="url(#fv-gold)" stroke-width="2.6"/>
+  <circle cx="64" cy="64" r="56.4" fill="none" stroke="#e9d8a6" stroke-width="0.9" opacity="0.58"/>
+  <circle cx="64" cy="64" r="54.2" fill="none" stroke="#c9a45c" stroke-width="1.8" stroke-linecap="round" opacity="0.45" stroke-dasharray="0.1 14.08"/>
+
+  <!-- halo -->
+  <g fill="none">
+    <circle cx="64" cy="64" r="43" stroke="#e9d8a6" stroke-width="0.8" opacity="0.45"/>
+    <circle cx="64" cy="64" r="41.5" stroke="#c9a45c" stroke-width="2.0"/>
+    <circle cx="64" cy="64" r="37.5" stroke="#e9d8a6" stroke-width="0.9" opacity="0.68"/>
+    <circle cx="64" cy="64" r="40" stroke="#e9d8a6" stroke-width="2.8" opacity="0.52" stroke-dasharray="0.9 9.57"/>
+  </g>
+
+  <!-- wings -->
+  <use href="#fv-wing"/>
+  <use href="#fv-wing" transform="translate(128 0) scale(-1 1)"/>
+
+  <!-- dark channel behind the monogram -->
+  <g fill="#0b0c0f" stroke="#0b0c0f" stroke-width="5.5" stroke-linejoin="round">
+    <path d="M58 23 L70 23 L70 92 C70 99 73.5 104 79 108 L79 112 L49 112 L49 108 C54.5 104 58 99 58 92 Z"/>
+    <path d="M42 38.5 C45 33 50.5 32 56 32 L80 32 C86 32 92 33 96 38.5 C92 44 86 45 80 45 L56 45 C50.5 45 45 44 42 38.5 Z"/>
+    <path d="M64 60.5 L82 60.5 C87 60.5 91.5 63.5 94 67.5 C91.5 71.5 87 74.5 82 74.5 L64 74.5 Z"/>
+  </g>
+
+  <!-- bold F-cross -->
+  <g fill="url(#fv-gold)" stroke="#5c4622" stroke-width="0.9" stroke-linejoin="round">
+    <path d="M58 23 L70 23 L70 92 C70 99 73.5 104 79 108 L79 112 L49 112 L49 108 C54.5 104 58 99 58 92 Z"/>
+    <path d="M42 38.5 C45 33 50.5 32 56 32 L80 32 C86 32 92 33 96 38.5 C92 44 86 45 80 45 L56 45 C50.5 45 45 44 42 38.5 Z"/>
+    <path d="M64 60.5 L82 60.5 C87 60.5 91.5 63.5 94 67.5 C91.5 71.5 87 74.5 82 74.5 L64 74.5 Z"/>
+  </g>
+  <g fill="none" stroke="#fff1cc" stroke-linecap="round" opacity="0.62">
+    <path d="M64 27 L64 101" stroke-width="1.3"/>
+    <path d="M49 38.5 L88 38.5" stroke-width="1.2"/>
+    <path d="M70 67.5 L85 67.5" stroke-width="1.1"/>
+  </g>
+  <circle cx="64" cy="38.5" r="2.6" fill="#e9d8a6" stroke="#8a6a2f" stroke-width="0.5"/>
+  <circle cx="64" cy="38.5" r="1.1" fill="#0b0c0f" opacity="0.6"/>
+
+  <!-- finial star and base jewel -->
+  <path d="M64 6.8 C64 11.48 65.89 14 69.4 14 C65.89 14 64 16.52 64 21.2 C64 16.52 62.11 14 58.6 14 C62.11 14 64 11.48 64 6.8 Z" fill="#e9d8a6" stroke="#8a6a2f" stroke-width="0.6"/>
+  <path d="M64 112 L67 116 L64 120 L61 116 Z" fill="#e9d8a6" opacity="0.85"/>
+  <circle cx="64" cy="123" r="1.3" fill="#e9d8a6" opacity="0.6"/>
+</svg>
